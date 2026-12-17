@@ -13,6 +13,10 @@ Kural (Google yayım-tarihi rehberi: yapılandırılmış tarih görünür tarih
     JA'da alt satırdaki 初版 eserin tarihidir, sayfa künyesindeki 初版 yanında geçerli sayılır).
   - Başlık ekseni: hero-eyebrow sürüm numarası taşıyorsa alt satırdaki sürümle aynı olmalı;
     ay-yıl taşıyorsa dateModified'ın ayıyla aynı olmalı.
+  - Başlık tarihi (O581): yazar/tür satırı (p.meta, p|div.date, p.kunye) tarih taşıyorsa
+    datePublished o tarihle (gün ya da ay düzeyinde) başlamalı; yıl taşıyıp okunamayan başlık
+    hatadır (okunamayan biçim sessizce atlanmasın). Hiçbir görünür tarihle kıyaslanamayan
+    datePublished ayrıca listelenir (bilgi, kapıyı düşürmez: ES/FR/DE/ZH/JA donuk diller).
 Görünür künyesi (sürüm künyesi ya da etiketli alt satır) olmayan sayfa kıyaslanmaz (sayılır, raporlanır).
 Çıkış: 0 = temiz, 1 = uyuşmazlık var.
 """
@@ -43,25 +47,45 @@ ETIKET = {
 REVIZYON = r"(Son revizyon|Last revised|Última revisión|Dernière révision|Zuletzt überarbeitet|Letzte Überarbeitung|最[后後]修[订訂]|最終改訂)"
 
 
+def kucult(dil, s):
+    # O581: Python lower() Türkçe büyük harfi yanlış küçültür ("ARALIK" → "aralik", "EKİM" → "eki̇m"
+    # birleşik noktayla); büyük harfli başlık tarihi (p.meta "DÜŞÜNCE · 31 AĞUSTOS 2026") ay
+    # listesinde bulunamaz. Türkçe sayfada I/İ önce Türkçe karşılığına çevrilir.
+    # İ her dilde önce i'ye çevrilir: lower() yalnız onu iki karaktere açar, tarihler() konumları
+    # küçültülmüş metinde bulup özgün metinden kestiği için uzunluk korunmalı.
+    if dil == "turkce":
+        s = s.replace("I", "ı")
+    return s.replace("İ", "i").lower()
+
+
+GUN_AY_YIL = r"(\d{1,2})(?:er|st|nd|rd|th)?\.?\s+(?:de\s+)?([A-Za-zÀ-ÿçğıöşüÇĞİÖŞÜäÄ]+)\s+(?:de\s+)?(\d{4})"
+
+
+def kucultmeler(dil, s):
+    # (küçültülmüş metin, ay listesi) çiftleri: önce sayfanın dili, sonra İngilizce yedek.
+    # İngilizce yedek düz lower() ile denenir: Türkçe küçültme "APRIL"ı "aprıl" yapar (O581 kırıcı D).
+    return [(kucult(dil, s), AYLAR.get(dil, "").split()), (s.lower(), AYLAR["english"].split())]
+
+
 def tarih_cevir(dil, s):
     s = s.strip()
     m = re.match(r"(\d{4})年(\d{1,2})月(\d{1,2})日", s)
     if m:
         return f"{m[1]}-{int(m[2]):02d}-{int(m[3]):02d}"
-    m = re.match(r"(\d{1,2})(?:er)?\.?\s+(?:de\s+)?([A-Za-zÀ-ÿçğıöşüÇĞİÖŞÜäÄ]+)\s+(?:de\s+)?(\d{4})", s)
-    if m:
-        ay = m[2].lower().replace("İ", "i")
-        for liste in (AYLAR.get(dil, ""), AYLAR["english"]):
-            aylar = liste.split()
-            if ay in aylar:
-                return f"{m[3]}-{aylar.index(ay) + 1:02d}-{int(m[1]):02d}"
+    for metin, aylar in kucultmeler(dil, s):
+        m = re.match(GUN_AY_YIL, metin)
+        if m and m[2] in aylar:
+            return f"{m[3]}-{aylar.index(m[2]) + 1:02d}-{int(m[1]):02d}"
     return None
 
 
 def tarihler(dil, k):
     out = [tarih_cevir(dil, m[0]) for m in re.finditer(r"\d{4}年\d{1,2}月\d{1,2}日", k)]
-    out += [tarih_cevir(dil, m[0]) for m in re.finditer(
-        r"\d{1,2}(?:er)?\.?\s+(?:de\s+)?[A-Za-zÀ-ÿçğıöşüÇĞİÖŞÜäÄ]+\s+(?:de\s+)?\d{4}", k)]
+    # O581 kırıcı E: bulucu da küçültülmüş metinde çalışır ("31 DE AGOSTO DE 2026", "1ER AOÛT").
+    # Küçültme uzunluğu korur (I→ı, İ→i tek karakter; Python'un İ→i̇ açılımı önce engellenir).
+    kk = kucult(dil, k)
+    out += [tarih_cevir(dil, k[m.start():m.end()]) for m in re.finditer(
+        r"\d{1,2}(?:er|st|nd|rd|th)?\.?\s+(?:de\s+)?[A-Za-zÀ-ÿçğıöşüÇĞİÖŞÜäÄ]+\s+(?:de\s+)?\d{4}", kk)]
     return [d for d in out if d]
 
 
@@ -69,18 +93,20 @@ def ay_yil(dil, s):
     m = re.search(r"(\d{4})年(\d{1,2})月(?!\s*\d)", s)
     if m:
         return f"{m[1]}-{int(m[2]):02d}"
-    for liste in (AYLAR.get(dil, ""), AYLAR["english"]):
-        for i, ay in enumerate(liste.split()):
-            m = re.search(r"(?<![\wÀ-ÿ])" + ay + r"\s+(\d{4})", s.lower())
-            if m:
-                return f"{m[1]}-{i + 1:02d}"
-    return None
+    # O581 kırıcı C: metinde İLK geçen ay-yıl alınır (ay listesinin sırası değil).
+    adaylar = []
+    for metin, aylar in kucultmeler(dil, s):
+        for i, ay in enumerate(aylar):
+            for m in re.finditer(r"(?<![\wÀ-ÿ])" + ay + r"\s+(?:de\s+)?(\d{4})", metin):
+                adaylar.append((m.start(), f"{m[1]}-{i + 1:02d}"))
+    return min(adaylar)[1] if adaylar else None
 
 
 def main():
-    sayfa = kunyesiz = ilk_kiyas = mod_kiyas = alt_satir = baslik_kiyas = muhur = 0
+    sayfa = kunyesiz = ilk_kiyas = mod_kiyas = alt_satir = baslik_kiyas = muhur = meta_kiyas = 0
     hatalar = []
     kunyesiz_yol = []
+    dp_kiyassiz = []
     dosyalar = [f for dil in DILLER for f in sorted((SITE / dil / "raporlar").glob("*.html"))]
     # O569: raporlar/ dışındaki makale sayfaları (Dinleme Üstüne dil köklerinde); kaynak yayın
     # haritası, çünkü Atom akışı updated'ı bu sayfaların dateModified'ından alır.
@@ -153,13 +179,31 @@ def main():
                 gecerli = {ilk, *asil}
                 if dp[0][:10] not in gecerli:
                     hatalar.append(f"{yol}: datePublished {dp[0]} ∉ künye ilk yayım {sorted(gecerli)}")
-            mb = re.search(r'<p class="meta">(.*?)</p>', t, re.S)
+            dp_kiyaslandi = bool(ilk and dp)
+            # O581: başlık tarihi yazar/tür satırında üç biçimde durur: p.meta (Katedral, Sturgeon…),
+            # p|div.date (Çay Masası, Anlamak, Görünmez Boşluk, Yüzsüz İletişim), p.kunye (Dinleme Üstüne).
+            mb = re.search(r'<(p|div) class="(?:meta|date|kunye)"[^>]*>(.*?)</\1>', t, re.S)
             if mb and dp:
-                b = re.search(r"(\d{4})年(\d{1,2})月(?:(\d{1,2})日)?", mb[1])
+                mt = html.unescape(re.sub(r"<[^>]+>", "", mb[2]))  # künye yoluyla aynı: etiket boşluksuz silinir
+                b = re.search(r"(\d{4})年(\d{1,2})月(?:(\d{1,2})日)?", mt)
                 if b:
                     beklenen = f"{b[1]}-{int(b[2]):02d}" + (f"-{int(b[3]):02d}" if b[3] else "")
+                else:
+                    # O581: Latin yazılı başlık tarihi de kıyaslanır (önce yalnız ZH/JA biçimi okunuyordu;
+                    # Katedral'in beş Latin sayfasında künye ilk yayım etiketi taşımıyor, ilk yayım başlıkta
+                    # ve sayfa sonu notunda; datePublished hiç kıyaslanmıyordu). Tam gün varsa gün, yoksa ay-yıl.
+                    tam = tarihler(dil, mt)
+                    beklenen = tam[0] if tam else ay_yil(dil, mt)
+                if beklenen:
+                    meta_kiyas += 1
+                    dp_kiyaslandi = True
                     if not dp[0].startswith(beklenen):
                         hatalar.append(f"{yol}: datePublished {dp[0]} başlık tarihiyle ({beklenen}) uyuşmuyor")
+                elif re.search(r"(?<!\d)(?:19|20)\d\d(?!\d)", mt):
+                    # O581 kırıcı A: yıl taşıyan ama okunamayan başlık sessizce atlanmasın.
+                    hatalar.append(f"{yol}: başlık tarihi okunamadı ({mt.strip()[:60]!r}); biçimi kapıya öğret")
+            if dp and not dp_kiyaslandi:
+                dp_kiyassiz.append(yol)
             ds = tarihler(dil, k) + (tarihler(dil, alt) if alt else [])
             me = re.search(r'<p class="hero-eyebrow">(.*?)</p>', t, re.S)
             if me and alt:
@@ -181,9 +225,13 @@ def main():
                 hatalar.append(f"{yol}: dateModified {dm[0]} < datePublished {dp[0]}")
     print(f"sayfa {sayfa} · görünür künyesiz {kunyesiz} · alt satırdan okunan {alt_satir} · "
           f"mühür satırından okunan {muhur} · "
-          f"datePublished kıyası {ilk_kiyas} · dateModified kıyası {mod_kiyas} · başlık kıyası {baslik_kiyas}")
+          f"datePublished kıyası {ilk_kiyas} · dateModified kıyası {mod_kiyas} · başlık kıyası {baslik_kiyas} · "
+          f"başlık tarihi kıyası {meta_kiyas}")
     if kunyesiz_yol:
         print("künyesiz (kıyaslanmadı): " + ", ".join(kunyesiz_yol))
+    if dp_kiyassiz:
+        # Bilgi (kapıyı düşürmez): görünür ilk yayım tarihi yok, datePublished doğrulanamıyor.
+        print(f"datePublished hiçbir görünür tarihle kıyaslanamadı ({len(dp_kiyassiz)}): " + ", ".join(dp_kiyassiz))
     if hatalar:
         print("\n".join(hatalar))
         print(f"✗ {len(hatalar)} uyuşmazlık")
