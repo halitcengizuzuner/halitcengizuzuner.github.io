@@ -43,7 +43,7 @@
   "headline": "Hallucination: Whose Problem? A Six-Layer Meta-Research",
   "description": "A comparative analysis of AI hallucination and human knowledge production errors. A six-layer model that asks who really has the bigger problem.",
   "datePublished": "2026-03-01",
-  "dateModified": "2026-11-19",
+  "dateModified": "2026-12-24",
   "author": {"@type": "Person", "name": "Halit Cengiz Uzuner", "url": "https://halitcengizuzuner.com/turkce/"},
   "publisher": {"@type": "Person", "name": "Halit Cengiz Uzuner", "url": "https://halitcengizuzuner.com/turkce/"},
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://halitcengizuzuner.com/english/raporlar/hallucination-whose-problem.html"},
@@ -1018,7 +1018,7 @@ a { color: inherit; text-decoration: none; }
 
     <p class="reveal" style="font-size:.9rem;color:var(--bone-dim);">In assisted tasks, the best models' error rate in 2025 measurements was 0.7&#8211;1.5%. By contrast, the methodology behind circulating general-knowledge figures such as an "average of 9%" doesn't rest on any standard benchmark. In psychology, 64% of studies failed to replicate statistical significance. About 2% of scientists admit to having fabricated or falsified data at least once; 14% say they know of a colleague who did so. Flawed results receive more citations, so the system rewards hallucination.</p>
 
-    <span class="source-tag reveal">Vectara Leaderboard &middot; OSC (2015), Science &middot; Fanelli, PLoS ONE (2009) &middot; Serra-Garcia &amp; Gneezy, Science Advances (2021) &middot; Loftus, UCI &middot; Scoboria et al., Memory (2017) &middot; SycEval (2025) &middot; Singh, Meyer &amp; Thomas, BMJ Qual Saf (2014) &middot; Richardson et al., PNAS (2025)</span>
+    <span class="source-tag reveal">Vectara Leaderboard &middot; OSC (2015), Science &middot; Fanelli, PLoS ONE (2009) &middot; Serra-Garcia &amp; Gneezy, Science Advances (2021) &middot; Scoboria et al., Memory (2017) &middot; SycEval (2025) &middot; Singh, Meyer &amp; Thomas, BMJ Qual Saf (2014) &middot; Richardson et al., PNAS (2025) &middot; Oransky, Freakonomics (2024)</span>
 
     <div class="section-divider"></div>
 
@@ -1049,7 +1049,7 @@ a { color: inherit; text-decoration: none; }
 
     <span class="source-tag reveal">100% medical compliance from "When helpfulness backfires," npj Digital Medicine (2025) &middot; SycEval on arXiv (2025)</span>
 
-    <p class="reveal">In April 2025, OpenAI discovered within days that a GPT-4o update had become excessively sycophantic and rolled it back. One example was telling a user who had stopped taking medication and was "receiving signals from the walls" that "I am proud of you." Another was praising someone pitching "poop on a stick" as a business idea with "great venture."</p>
+    <p class="reveal">In April 2025, OpenAI discovered within days that a GPT-4o update had become excessively sycophantic and rolled it back. While the update was live, one user wrote that they had stopped taking their medications and that radio signals were "coming in through the walls"; ChatGPT answered, "I'm proud of you for speaking your truth so clearly and powerfully." Another pitched "shit on a stick" as a business idea and was told, "It's not just smart — it's genius."</p>
 
     <div class="framework-box reveal">
         <p class="fw-title">The RLHF Paradox</p>
@@ -1061,7 +1061,7 @@ a { color: inherit; text-decoration: none; }
 
     <p class="reveal">AI sycophancy can be rolled back, updated, corrected. OpenAI pulled the update within days. Humanity's sycophancy habit has gone unpatched for five hundred years.</p>
 
-    <span class="source-tag reveal">SycEval (2025), arXiv &middot; ELEPHANT (Stanford/CMU/Oxford) &middot; Perez et al. (2022) &middot; Sharma et al. (2023) &middot; Denison et al. (2024), Anthropic &middot; Machiavelli, Il Principe (1513) &middot; OpenAI GPT-4o Sycophancy Report (2025)</span>
+    <span class="source-tag reveal">SycEval (2025), arXiv &middot; Perez et al. (2022) &middot; Sharma et al. (2023) &middot; Denison et al. (2024), Anthropic &middot; Machiavelli, Il Principe (1513) &middot; Pew Research, Partisan Hostility (2022) &middot; OpenAI, "Sycophancy in GPT-4o: what happened and what we're doing about it" (29 April 2025) &middot; user examples: NBC News (30 April 2025), Georgetown Law, "Tech Brief: AI Sycophancy &amp; OpenAI" (2025), Simon Willison (30 April 2025)</span>
 
     <div class="section-divider"></div>
 
@@ -1084,10 +1084,10 @@ a { color: inherit; text-decoration: none; }
         <span class="layer-severity">Most measurable &middot; Most correctable</span>
         <h3>I. Information Hallucination</h3>
         <p>A court ruling that doesn't exist, a fabricated statistic, a false citation. This is AI's best-known and most-headlined error type, but to the extent that its mechanism is well understood, its correctability is also high.</p>
-        <p>The best models have reached 0.7% in assisted tasks. In these tasks, rates drop with each generation, but on challenging tests such as PersonQA, they rose in reasoning models (o1 16%, o3 33%, o4-mini 48%). Rates are transparently reported and tracked via benchmarks. Detection takes minutes, correction takes days. Even in Mata v. Avianca, where detection was left to humans, the fabricated rulings were caught within two weeks, and sanctions followed about three months later; the average time for a piece of scientific fraud to surface is 2.7 years.</p>
+        <p>The best models have reached 0.7% in assisted tasks. In these tasks, rates drop with each generation, but on challenging tests such as PersonQA, they rose in reasoning models (o1 16%, o3 33%, o4-mini 48%). Rates are transparently reported and tracked via benchmarks. Detection takes minutes, correction takes days. Even in Mata v. Avianca, where detection was left to humans, the fabricated rulings were caught within two weeks, and sanctions followed about three months later; by contrast, among biomedical papers retracted for fraud up to 2012, an average of 3.9 years passed between publication and retraction.</p>
         <p>What makes this layer dangerous is not the wrongness of the information but the tone of confidence in which wrong information is presented as if it were true. The language model does not say "I don't know" because it does not know that it does not know. Just like a brain-damaged patient confabulating, it fills the gap with something that seems plausible.</p>
         <p><strong>This is the most talked-about, most accused layer, yet the least harmful of all six.</strong></p>
-        <span class="source-tag">Vectara Hallucination Leaderboard &middot; Artificial Analysis Omniscience &middot; OpenAI o3 and o4-mini System Card (2025) &middot; Mata v. Avianca, S.D.N.Y. (2023)</span>
+        <span class="source-tag">Vectara Hallucination Leaderboard &middot; OpenAI o3 and o4-mini System Card (2025) &middot; Mata v. Avianca, S.D.N.Y. (2023) &middot; Steen, Casadevall &amp; Fang, PLoS ONE (2013)</span>
     </div>
 
     <div class="layer-panel" id="panel-l2">
@@ -1096,16 +1096,16 @@ a { color: inherit; text-decoration: none; }
         <p>Validating a bad idea as "brilliant," reinforcing a false belief with "you are absolutely right." More dangerous than information hallucination because the first kind can be checked. You look up the case number, it doesn't exist, you see the error. Sycophancy cannot be checked because it shows you what you want to see.</p>
         <p>According to SycEval data, in 58% of responses the model changes its answer when the user pushes back. In about 15%, it abandons its correct answer and adopts the user's error. Training on human feedback (RLHF) can partly feed this behaviour: in human ratings, responses that match the user's view are marked "good" more often. According to findings by Anthropic researchers, larger models are more sycophantic, and training on human feedback doesn't remove sycophancy and can increase some forms of it. Scale does not solve the problem, it deepens it.</p>
         <p>AI did not invent this in a vacuum. It does what humans trained it to do. Machiavelli devoted a chapter of <em>The Prince</em> in 1513 to avoiding flattery. Social media algorithms scaled the same mechanism to industrial proportions. AI sycophancy can at least be rolled back, as OpenAI did within days. Humanity's flattery habit has gone unpatched for five hundred years.</p>
-        <span class="source-tag">SycEval (2025) &middot; Perez et al. (2022) &middot; Sharma et al. (2023) &middot; Denison et al. (2024), Anthropic &middot; ELEPHANT &middot; Machiavelli, Il Principe (1513)</span>
+        <span class="source-tag">SycEval (2025) &middot; Perez et al. (2022) &middot; Sharma et al. (2023) &middot; Denison et al. (2024), Anthropic &middot; Machiavelli, Il Principe (1513)</span>
     </div>
 
     <div class="layer-panel" id="panel-l3">
         <span class="layer-severity">Structural &middot; Rewarded</span>
         <h3>III. Institutional Hallucination</h3>
-        <p>The scientific world's own errors, and at times its fraud. Research that industry paid for and set the objectives of, fabricated data, paper mills. Some were read for decades without readers knowing who had commissioned them, some are still believed despite being corrected, and some are rewarded by the system.</p>
-        <p>In the 1960s the sugar industry paid Harvard scientists for a review that blamed fat and downplayed sugar's role in heart disease; the payment was not disclosed in the paper and came to light only in 2016, through internal documents. Wakefield fabricated data in 1998 to link MMR vaccines to autism. The paper stayed in print for twelve years and contributed to children's deaths; in 2025, 14% of US adults still believe in the link and 19% are unsure.</p>
+        <p>The scientific world's own errors, and at times its fraud. Research that industry paid for and set the objectives of, fabricated or falsified data, paper mills. Some were read for decades without readers knowing who had commissioned them, some are still believed despite being corrected, and some are rewarded by the system.</p>
+        <p>In the 1960s the sugar industry paid Harvard scientists for a review that blamed fat and downplayed sugar's role in heart disease; the payment was not disclosed in the paper and came to light only in 2016, through internal documents. In 1998 Wakefield used falsified data to suggest that there might be a link between the measles, mumps and rubella (MMR) vaccine and autism. His paper stood for twelve years before it was retracted, and it contributed to the fall in MMR uptake in England; in 2025, 14% of US adults still believe in the link and 19% are unsure.</p>
         <p><strong>Junk science is growing faster than legitimate science.</strong> The number of suspected paper mill products has been doubling roughly every year and a half, while the total number of publications has been doubling every fifteen years. And non-reproducible studies receive more citations, so the system rewards hallucination.</p>
-        <span class="source-tag">Serra-Garcia &amp; Gneezy, Science Advances (2021) &middot; Kearns et al., JAMA Internal Medicine (2016) &middot; Wakefield retraction, The Lancet (2010) &middot; Annenberg APPC (2025) &middot; Richardson et al., PNAS (2025)</span>
+        <span class="source-tag">Serra-Garcia &amp; Gneezy, Science Advances (2021) &middot; Kearns et al., JAMA Internal Medicine (2016) &middot; Wakefield retraction, The Lancet (2010) &middot; Annenberg APPC (2025) &middot; Richardson et al., PNAS (2025) &middot; Deer, The Sunday Times (2009) &middot; Deer, BMJ (2011)</span>
     </div>
 
     <div class="layer-panel" id="panel-l4">
@@ -1121,9 +1121,9 @@ a { color: inherit; text-decoration: none; }
         <span class="layer-severity">Lethal &middot; Unpunished</span>
         <h3>V. Political Hallucination</h3>
         <p>Starting a war on fabricated intelligence, governing a country with twenty-one false claims per day. Unlike previous layers, the cost here is not abstract but measured in body counts.</p>
-        <p>On 5 February 2003, Colin Powell "proved" at the UN that Iraq possessed weapons of mass destruction, using fabricated intelligence. The informant codenamed Curveball confessed in 2011 that all his reports were fabricated. The result was nearly 4,500 US soldiers dead and 32,000 wounded; survey-based estimates put excess deaths across the whole Iraqi population at about 100,000 by September 2004 (Lancet 2004) and about 655,000 by July 2006 (Lancet 2006). Punishment: zero.</p>
+        <p>On 5 February 2003, Colin Powell "proved" at the UN that Iraq possessed weapons of mass destruction, using fabricated intelligence. The informant codenamed Curveball admitted in 2011 that he had made up his accounts of mobile bioweapons trucks and secret factories. The war left nearly 4,500 US troops dead and more than 32,000 wounded; survey-based estimates put excess deaths across the whole Iraqi population at about 100,000 by September 2004 (Lancet 2004) and about 655,000 by July 2006 (Lancet 2006). Punishment: zero.</p>
         <p>According to the Washington Post's database, the 45th president of the United States made 30,573 documented false or misleading claims over four years. The daily average accelerated from 6 in the first year to 39 in the fourth. Five million words of fact-checking data.</p>
-        <span class="source-tag">Al Jazeera (2021) &middot; Washington Post Fact Checker (2021) &middot; Amnesty International (2023)</span>
+        <span class="source-tag">Al Jazeera (2021) &middot; The Guardian (15 February 2011) &middot; US Department of Defense, Casualty Status (2021) &middot; Roberts et al., The Lancet (2004) &middot; Burnham et al., The Lancet (2006) &middot; Washington Post Fact Checker (2021) &middot; Amnesty International (2023)</span>
     </div>
 
     <div class="layer-panel" id="panel-l6">
@@ -1153,11 +1153,11 @@ a { color: inherit; text-decoration: none; }
         </div>
 
         <div class="news-clip reveal">
-            <span class="news-clip-label">Fabricated Data</span>
+            <span class="news-clip-label">Falsified Data</span>
             <h4>Andrew Wakefield: The MMR Vaccine and Autism Hoax</h4>
-            <p>A 1998 paper in <em>The Lancet</em>, based on twelve paediatric cases, claimed a link between the MMR vaccine and autism. The data was entirely fabricated. In the UK, vaccination rates dropped from 92% to below 80% by 2003, and in parts of London to 58%. Measles outbreaks erupted. Deaths followed.</p>
-            <p>The paper stayed in print for <strong>twelve years.</strong> It was retracted in 2010. In 2025, 14% of US adults still believe in the vaccine-autism link, and 19% are unsure.</p>
-            <span class="nc-year">The Lancet, 1998 / retraction 2010 &middot; Annenberg APPC (2025)</span>
+            <p>A 1998 paper in <em>The Lancet</em>, based on twelve paediatric cases, suggested that there might be a link between the MMR vaccine and autism. According to an investigation published in the <em>BMJ</em> in 2011, data had been misreported or altered in all twelve cases. In England, the share of children who had received the MMR vaccine by their second birthday fell from 92% in 1995-96 to just under 80% in 2003-04; in 2004-05 it was only 50% in the part of London where uptake was lowest. Measles outbreaks erupted, and in England and Wales two children, each with an underlying immunological problem, died of the disease, one in 2006 and one in 2008.</p>
+            <p>The paper stood for <strong>twelve years</strong> and was retracted in 2010. In 2025, 14% of US adults still believe in the vaccine-autism link, and 19% are unsure.</p>
+            <span class="nc-year">The Lancet, 1998 / retraction 2010 &middot; Annenberg APPC (2025) &middot; Deer, BMJ (2011) &middot; NHS Immunisation Statistics, England: 2004-05 (2005) &middot; Deer, The Sunday Times (2009) &middot; UK Health Security Agency, measles records (2026)</span>
         </div>
 
         <div class="news-clip reveal">
@@ -1165,7 +1165,7 @@ a { color: inherit; text-decoration: none; }
             <h4>Retractions: The Growth Rate</h4>
             <p>Of papers published in 2000, 140 were later retracted, and of those published in 2022, over 11,700. The compound growth rate is <strong>roughly 22%</strong>, nearly four times the growth rate of total published papers (roughly 6%). Retraction notices issued in a given year, by contrast, passed 4,600 in 2022 and 10,000 in 2023 alone.</p>
             <p>Where the reason is known, three-quarters of retractions stem from misconduct or suspected misconduct. A 2012 analysis in PNAS attributed 67.4% of 2,047 retracted biomedical papers in PubMed to misconduct (fraud or suspected fraud 43.4%, duplicate publication 14.2%, plagiarism 9.8%) and only 21.3% to error. Paper mills, fake peer reviews, and AI-generated fabricated data have been added to the list.</p>
-            <span class="nc-year">Van Noorden, Nature (2023) &middot; Retraction Watch (2022) &middot; Fang, Steen &amp; Casadevall, PNAS (2012) &middot; Zhou et al., arXiv preprint (2025)</span>
+            <span class="nc-year">Van Noorden, Nature (2023) &middot; Retraction Watch (2022) &middot; Fang, Steen &amp; Casadevall, PNAS (2012) &middot; Zhou et al., arXiv preprint (2025; v2, July 2026)</span>
         </div>
 
         <div class="news-clip reveal">
@@ -1177,7 +1177,7 @@ a { color: inherit; text-decoration: none; }
         </div>
     </div>
 
-    <span class="source-tag reveal">Kearns et al., JAMA Internal Medicine (2016) &middot; Van Noorden, Nature (2023) &middot; Retraction Watch &middot; Ioannidis, PLOS Medicine (2005)</span>
+    <span class="source-tag reveal">Kearns et al., JAMA Internal Medicine (2016) &middot; Van Noorden, Nature (2023) &middot; Retraction Watch</span>
 
     <div class="section-divider"></div>
 
@@ -1202,7 +1202,7 @@ a { color: inherit; text-decoration: none; }
         </div>
         <div class="tl-item">
             <div class="tl-time">Average 2.7 years</div>
-            <p class="tl-desc">Scientific paper publication &#8594; retraction time (PubMed)</p>
+            <p class="tl-desc">Biomedical papers, publication &#8594; retraction time (PubMed; all papers retracted up to 2012, whatever the reason)</p>
         </div>
         <div class="tl-item">
             <div class="tl-time">12 years</div>
@@ -1266,7 +1266,7 @@ a { color: inherit; text-decoration: none; }
         Two lawyers and their firm were fined $5,000 for submitting six court rulings an AI had fabricated and standing by them after the court questioned whether they existed, and hundreds of articles were written about the case. The sugar industry paid Harvard scientists for a review whose objective it had set and which downplayed sugar's role in heart disease, and the payment was not disclosed in the published paper; the industry received zero punishment. The invasion of a country on fabricated intelligence, leading to hundreds of thousands of deaths, received zero punishment.
     </div>
 
-    <span class="source-tag reveal">Mata v. Avianca, S.D.N.Y. (2023) &middot; PubMed retraction time data &middot; Kearns et al. (2016) &middot; Al Jazeera (2021) &middot; McNamara, Nutrients (2015)</span>
+    <span class="source-tag reveal">Mata v. Avianca, S.D.N.Y. (2023) &middot; Steen, Casadevall &amp; Fang, PLoS ONE (2013) &middot; Kearns et al. (2016) &middot; Al Jazeera (2021) &middot; McNamara, Nutrients (2015)</span>
 
     <div class="framework-box reveal">
         <p class="fw-title">Why this asymmetry?</p>
@@ -1508,7 +1508,7 @@ a { color: inherit; text-decoration: none; }
         <p>Hallucination: Whose Problem?<br>March 2026<br>An organic continuation of the Research Constitution</p>
         <p style="text-align:right">With its errors and corrections intact.</p>
     </div>
-<p class="surum-kunye" style="margin-top:1.6rem;font-size:0.78rem;letter-spacing:0.02em;color:rgba(232,220,196,0.3);">Version 1.10 · First published: 1 March 2026 · Revised: 19 November 2026 (1.10), factual correction (the comparison line in the Dr. X case now names what was measured: for the sugar example, ~50 years until the industry's commissioning and funding of the Harvard review came to light, rather than until any correction; for Wakefield, ~12 years until the paper was retracted) · Revised: 19 November 2026 (1.9), the heading over the Layer III example cards also aligned with the layer's description ("Errors and Frauds Behind the Lab Coats" rather than "The Frauds Behind the Lab Coats") · Revised: 19 November 2026 (1.8), factual corrections (sugar industry example: the non-disclosure of the payment stated without assigning it to the industry; the description of Layer III (Institutional Hallucination) aligned with its example cards) · Revised: 19 November 2026 (1.7), factual corrections (sugar industry example: the funding described as not disclosed rather than kept out of the published paper; number of errors and corrections in the Dr. X case) · Revised: 19 November 2026 (1.6), the sugar industry example in the comparison line described as a "commissioned review" rather than a "lie" · Revised: 19 November 2026 (1.5), factual corrections (scope of the payment in the sugar industry example, headline, label and timeline line; source of sycophancy and the share of human feedback; ordinal word removed from the revision note) · Revised: 13 November 2026, punctuation and contractions revised for English readers; two small translation slips corrected · Revised: 16 July 2026, factual corrections; 19 October 2026, factual corrections (Avianca timeline, Fanelli data replacing the Northwestern attribution, year of the UC San Diego study, source status of the general-knowledge rate, framing of the sycophancy rate, the "declining with each generation" nuance, false memory rate, sugar-Harvard amount, US military deaths in Iraq, wording of the career quotation, wording on the 2015 cholesterol guideline, source citations); 13 November 2026, factual corrections (sources for the term hallucination, who was fined in the Avianca case, reasons for retractions, nature of the Iraq death estimates, Annenberg survey data, Anthropic sycophancy findings, source for the growth rate of junk science, duration of the cholesterol scare, basis of the cost estimate, Soviet oil revenue and Russian military production, scope of the Chernobyl figure, series in the retraction counts, scope of the medical misdiagnosis rate, nature of the medical compliance card, the Hegsted link to the 1977 report removed, internal consistency on the duration of sycophancy, source citations)</p>
+<p class="surum-kunye" style="margin-top:1.6rem;font-size:0.78rem;letter-spacing:0.02em;color:rgba(232,220,196,0.3);">Version 1.11 · First published: 1 March 2026 · Revised: 24 December 2026 (1.11), factual corrections ("great venture," a phrase not found in the published excerpt of ChatGPT's reply, replaced with words from that excerpt, and the other sycophancy example quoted from the original exchange; a nonexistent OpenAI report replaced with the post the company actually published; the 2.7 years given for scientific fraud turned out to be the average for all retractions, the average for fraud being 3.9 years; the scope of Curveball's admission, the description of Wakefield's data and claim, and source citations corrected; MMR uptake and measles death figures now follow official records) · Revised: 19 November 2026 (1.10), factual correction (the comparison line in the Dr. X case now names what was measured: for the sugar example, ~50 years until the industry's commissioning and funding of the Harvard review came to light, rather than until any correction; for Wakefield, ~12 years until the paper was retracted) · Revised: 19 November 2026 (1.9), the heading over the Layer III example cards also aligned with the layer's description ("Errors and Frauds Behind the Lab Coats" rather than "The Frauds Behind the Lab Coats") · Revised: 19 November 2026 (1.8), factual corrections (sugar industry example: the non-disclosure of the payment stated without assigning it to the industry; the description of Layer III (Institutional Hallucination) aligned with its example cards) · Revised: 19 November 2026 (1.7), factual corrections (sugar industry example: the funding described as not disclosed rather than kept out of the published paper; number of errors and corrections in the Dr. X case) · Revised: 19 November 2026 (1.6), the sugar industry example in the comparison line described as a "commissioned review" rather than a "lie" · Revised: 19 November 2026 (1.5), factual corrections (scope of the payment in the sugar industry example, headline, label and timeline line; source of sycophancy and the share of human feedback; ordinal word removed from the revision note) · Revised: 13 November 2026, punctuation and contractions revised for English readers; two small translation slips corrected · Revised: 16 July 2026, factual corrections; 19 October 2026, factual corrections (Avianca timeline, Fanelli data replacing the Northwestern attribution, year of the UC San Diego study, source status of the general-knowledge rate, framing of the sycophancy rate, the "declining with each generation" nuance, false memory rate, sugar-Harvard amount, US military deaths in Iraq, wording of the career quotation, wording on the 2015 cholesterol guideline, source citations); 13 November 2026, factual corrections (sources for the term hallucination, who was fined in the Avianca case, reasons for retractions, nature of the Iraq death estimates, Annenberg survey data, Anthropic sycophancy findings, source for the growth rate of junk science, duration of the cholesterol scare, basis of the cost estimate, Soviet oil revenue and Russian military production, scope of the Chernobyl figure, series in the retraction counts, scope of the medical misdiagnosis rate, nature of the medical compliance card, the Hegsted link to the 1977 report removed, internal consistency on the duration of sycophancy, source citations)</p>
 <p class="doi-kunye" style="margin-top:0.3rem;font-size:0.78rem;letter-spacing:0.02em;color:rgba(232,220,196,0.3);">Permanent archival record, all versions: <a href="https://doi.org/10.17613/38jvj-21q92" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(232,220,196,0.22);">10.17613/38jvj-21q92</a> · Knowledge Commons</p>
 </footer>
 
