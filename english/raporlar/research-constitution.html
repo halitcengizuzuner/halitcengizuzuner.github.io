@@ -3132,7 +3132,7 @@ function stopSnow() {
           current = target;
           clearInterval(interval);
         }
-        el.textContent = (target > 1000 ? Math.floor(current).toLocaleString('tr') : Math.floor(current)) + suffix;
+        el.textContent = (target > 1000 ? Math.floor(current).toLocaleString('en-US') : Math.floor(current)) + suffix;
       }, 25);
       io.unobserve(el);
     });
