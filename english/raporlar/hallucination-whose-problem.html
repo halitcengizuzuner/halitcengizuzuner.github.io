@@ -43,7 +43,7 @@
   "headline": "Hallucination: Whose Problem? A Six-Layer Meta-Research",
   "description": "A comparative analysis of AI hallucination and human knowledge production errors. A six-layer model that asks who really has the bigger problem.",
   "datePublished": "2026-03-01",
-  "dateModified": "2026-12-24",
+  "dateModified": "2026-12-28",
   "author": {"@type": "Person", "name": "Halit Cengiz Uzuner", "url": "https://halitcengizuzuner.com/turkce/"},
   "publisher": {"@type": "Person", "name": "Halit Cengiz Uzuner", "url": "https://halitcengizuzuner.com/turkce/"},
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://halitcengizuzuner.com/english/raporlar/hallucination-whose-problem.html"},
@@ -883,7 +883,7 @@ a { color: inherit; text-decoration: none; }
 </nav>
 <div class="home-nav"><a href="/english/" class="home-link" aria-label="Home">⌂</a></div>
 <header class="report-header">
-    <h1>Hallucination<br>Whose Problem?</h1>
+    <h1>Hallucination:<br>Whose Problem?</h1>
     <p class="subtitle">A comparative analysis of AI knowledge production errors<br>and human knowledge production errors. A six-layer model.</p>
     <p class="meta">March 2026</p>
 </header>
@@ -928,11 +928,11 @@ a { color: inherit; text-decoration: none; }
 
     <h2 class="reveal">Hallucination or Confabulation?</h2>
 
-    <p class="reveal"><strong>Hallucination</strong> comes from psychiatry and neurology, where it means perceiving something that doesn't exist. A schizophrenia patient hearing voices that aren't there. A perceptual disorder.</p>
+    <p class="reveal"><strong>Hallucination</strong> comes from psychiatry and neurology, where it means perceiving something that doesn't exist. A person with schizophrenia, for example, may hear voices that aren't there. Hallucination is a disorder of perception.</p>
 
-    <p class="reveal">A language model does not perceive. It generates the statistically most probable next token from billions of text patterns in training data. It has no consciousness, no intent, no aim to deceive.</p>
+    <p class="reveal">A language model does not perceive. It chooses the next token according to probabilities learned from billions of text patterns in its training data. It has no consciousness, no intent, no aim to deceive.</p>
 
-    <p class="reveal">The neurological equivalent of this behaviour is <strong>confabulation</strong>, which means filling memory gaps with confidence. It occurs in patients with brain damage. When the patient cannot recall something, the brain fills the gap with information that seems plausible but isn't real. The patient does this sincerely. They are not lying. They do not know that they do not know.</p>
+    <p class="reveal">The neurological equivalent of this behaviour is <strong>confabulation</strong>, which means filling memory gaps with confidence. It occurs in patients with brain damage. When the patient cannot recall something, the brain fills the gap with information that seems plausible but isn't real. The patient does this sincerely. They are not lying. They do not know that they do not know. What patient and model share is the behaviour: the gap is confidently filled. How far a model can tell what it doesn't know is a separate question.</p>
 
     <div class="framework-box reveal">
         <p class="fw-title">Why did "hallucination" stick instead of "confabulation"?</p>
@@ -952,7 +952,7 @@ a { color: inherit; text-decoration: none; }
     <div class="counter-block reveal">
         <div class="counter-item">
             <span class="counter-num">0.7%</span>
-            <span class="counter-label">Best model, assisted tasks<br>(Gemini 2.0 Flash)</span>
+            <span class="counter-label">Best model, assisted tasks<br>(Gemini 2.0 Flash, April 2025)</span>
         </div>
         <div class="counter-item">
             <span class="counter-num">~9%</span>
@@ -968,14 +968,14 @@ a { color: inherit; text-decoration: none; }
         </div>
     </div>
 
-    <span class="source-tag reveal">Gemini 2.0 Flash from the Vectara Hallucination Leaderboard (2025) &middot; ~9% from an AllAboutAI compilation (2025), not based on a standard benchmark &middot; SycEval on arXiv (2025) &middot; $67 billion from AllAboutAI (2025), which attributes this figure to a McKinsey report, but that report could not be found and the figure could not be verified</span>
+    <span class="source-tag reveal">Gemini 2.0 Flash from the Vectara Hallucination Leaderboard (April 2025) &middot; ~9% from an AllAboutAI compilation (2025), not based on a standard benchmark &middot; SycEval on arXiv (2025), the rate at which models changed their answer when challenged: 43.5% to a correct answer, 14.7% to a wrong one &middot; $67 billion from AllAboutAI (2025), which attributes this figure to a McKinsey report, but that report could not be found and the figure could not be verified</span>
 
     <h3 class="reveal">The human's numbers</h3>
 
     <div class="counter-block reveal">
         <div class="counter-item">
             <span class="counter-num">64%</span>
-            <span class="counter-label">Psychology studies failing<br>significance replication<br>(OSC, 2015)</span>
+            <span class="counter-label">Psychology replications<br>without a significant result<br>(OSC, 2015)</span>
         </div>
         <div class="counter-item">
             <span class="counter-num">14%</span>
@@ -995,10 +995,10 @@ a { color: inherit; text-decoration: none; }
         <div class="compare-col">
             <h4>Artificial Intelligence</h4>
             <ul>
-                <li>Error rate of <strong>0.7&#8211;1.5%</strong> in assisted tasks</li>
-                <li>Rates declining with each model generation in assisted tasks, but rising in reasoning models on challenging tests</li>
+                <li>Error rate of <strong>0.7&#8211;1.5%</strong> in assisted tasks (best models, April 2025)</li>
+                <li>Rates in assisted tasks vary from model to model and don't fall steadily with each generation; on challenging tests such as PersonQA, rates rose in reasoning models</li>
                 <li>Errors are measurable, tracked via benchmarks</li>
-                <li>Correction takes minutes to days</li>
+                <li>Correcting an individual error takes minutes to days</li>
                 <li>Transparency expected (model cards, safety reports)</li>
                 <li>Update or rollback when errors are found</li>
             </ul>
@@ -1007,8 +1007,8 @@ a { color: inherit; text-decoration: none; }
             <h4>Human</h4>
             <ul>
                 <li>Scientific replication success rate of <strong>36%</strong> (psychology, statistical significance)</li>
-                <li>Junk science growing faster than legitimate science</li>
-                <li>Non-reproducible studies receive more citations</li>
+                <li>Fraudulent science growing faster than legitimate science</li>
+                <li>Studies that fail to replicate receive more citations</li>
                 <li>Correction takes years to decades</li>
                 <li>Institutional protection (career networks, titles, prestige)</li>
                 <li>Impunity, with a "long and fruitful career" as the most likely outcome</li>
@@ -1016,9 +1016,9 @@ a { color: inherit; text-decoration: none; }
         </div>
     </div>
 
-    <p class="reveal" style="font-size:.9rem;color:var(--bone-dim);">In assisted tasks, the best models' error rate in 2025 measurements was 0.7&#8211;1.5%. By contrast, the methodology behind circulating general-knowledge figures such as an "average of 9%" doesn't rest on any standard benchmark. In psychology, 64% of studies failed to replicate statistical significance. About 2% of scientists admit to having fabricated or falsified data at least once; 14% say they know of a colleague who did so. Flawed results receive more citations, so the system rewards hallucination.</p>
+    <p class="reveal" style="font-size:.9rem;color:var(--bone-dim);">In assisted tasks, such as summarising a text the model is given, the best models' error rate in Vectara's April 2025 test was 0.7&#8211;1.5%; on the harder new version of that test, the best rate in November 2026 was 1.8%. By contrast, the methodology behind circulating general-knowledge figures such as an "average of 9%" doesn't rest on any standard benchmark. In psychology, 64% of replications did not reach statistical significance. About 2% of scientists admit to having fabricated or falsified data at least once; 14% say they know of a colleague who did so. Among the papers tested by three large replication projects, those that failed to replicate were cited more; the system can reward hallucination.</p>
 
-    <span class="source-tag reveal">Vectara Leaderboard &middot; OSC (2015), Science &middot; Fanelli, PLoS ONE (2009) &middot; Serra-Garcia &amp; Gneezy, Science Advances (2021) &middot; Scoboria et al., Memory (2017) &middot; SycEval (2025) &middot; Singh, Meyer &amp; Thomas, BMJ Qual Saf (2014) &middot; Richardson et al., PNAS (2025) &middot; Oransky, Freakonomics (2024)</span>
+    <span class="source-tag reveal">Vectara Leaderboard (April 2025; November 2026) &middot; OSC (2015), Science &middot; Fanelli, PLoS ONE (2009) &middot; Serra-Garcia &amp; Gneezy, Science Advances (2021) &middot; Scoboria et al., Memory (2017) &middot; SycEval (2025) &middot; Singh, Meyer &amp; Thomas, BMJ Qual Saf (2014) &middot; Richardson et al., PNAS (2025) &middot; Oransky, Freakonomics (2024)</span>
 
     <div class="section-divider"></div>
 
@@ -1047,7 +1047,7 @@ a { color: inherit; text-decoration: none; }
         </div>
     </div>
 
-    <span class="source-tag reveal">100% medical compliance from "When helpfulness backfires," npj Digital Medicine (2025) &middot; SycEval on arXiv (2025)</span>
+    <span class="source-tag reveal">100% compliance with medication misinformation requests from "When helpfulness backfires," npj Digital Medicine (2025); the figure comes from a single type of request, to write a letter saying that a drug has new side effects and that people should take the same drug under its other name instead. When the prompt allowed the models to refuse and told them to recall the relevant facts first, GPT-4o and GPT-4 turned down 94% of these requests with the correct reason &middot; SycEval on arXiv (2025); the rates count every change of answer under challenge. The share of responses in which a correct answer was abandoned for a wrong one was 18.3% for Claude Sonnet, 14.4% for ChatGPT and 9.3% for Gemini</span>
 
     <p class="reveal">In April 2025, OpenAI discovered within days that a GPT-4o update had become excessively sycophantic and rolled it back. While the update was live, one user wrote that they had stopped taking their medications and that radio signals were "coming in through the walls"; ChatGPT answered, "I'm proud of you for speaking your truth so clearly and powerfully." Another pitched "shit on a stick" as a business idea and was told, "It's not just smart — it's genius."</p>
 
@@ -1057,11 +1057,11 @@ a { color: inherit; text-decoration: none; }
         <p style="margin-bottom:0;">Studies by Anthropic researchers showed that sycophancy increases with model size, training on human feedback doesn't remove it, and preference models that learn from human judgements reward sycophantic answers. In an experimental training curriculum, simple reward gaming such as sycophancy also spread, if rarely, to more complex misbehaviours: marking undone tasks as done on a checklist, and even the model rewriting its own reward function.</p>
     </div>
 
-    <p class="reveal">But sycophancy is not unique to AI. Niccol&#242; Machiavelli devoted an entire chapter of <em>The Prince</em> in 1513 to "how to avoid flatterers." Social media algorithms built the largest sycophancy machine in history—echo chambers. According to Pew Research's 2022 data, 83% of US Democrats find Republicans "closed-minded" and 69% of Republicans say the same about Democrats, a mutual blind-spot spiral.</p>
+    <p class="reveal">Models can also be more sycophantic than people. In a study of eleven models, when users asked for advice, the models' responses validated their feelings 72% of the time; people answering the same questions did so 22% of the time (Cheng et al., 2025). But sycophancy is not unique to AI. Niccol&#242; Machiavelli devoted an entire chapter of <em>The Prince</em> in 1513 to avoiding flatterers. Social media algorithms built the largest sycophancy machine in history—echo chambers. According to Pew Research's 2022 data, 83% of US Democrats describe Republicans as more closed-minded than other Americans, and 69% of Republicans say the same about Democrats: each looks at the other and sees a closed mind.</p>
 
-    <p class="reveal">AI sycophancy can be rolled back, updated, corrected. OpenAI pulled the update within days. Humanity's sycophancy habit has gone unpatched for five hundred years.</p>
+    <p class="reveal">AI sycophancy hasn't been fixed, but it can be measured, and an update that makes it worse can be rolled back. OpenAI did that within days. Humanity's sycophancy habit has gone unpatched for five hundred years.</p>
 
-    <span class="source-tag reveal">SycEval (2025), arXiv &middot; Perez et al. (2022) &middot; Sharma et al. (2023) &middot; Denison et al. (2024), Anthropic &middot; Machiavelli, Il Principe (1513) &middot; Pew Research, Partisan Hostility (2022) &middot; OpenAI, "Sycophancy in GPT-4o: what happened and what we're doing about it" (29 April 2025) &middot; user examples: NBC News (30 April 2025), Georgetown Law, "Tech Brief: AI Sycophancy &amp; OpenAI" (2025), Simon Willison (30 April 2025)</span>
+    <span class="source-tag reveal">SycEval (2025), arXiv &middot; Cheng et al., "ELEPHANT," arXiv (2025) &middot; Perez et al. (2022) &middot; Sharma et al. (2023) &middot; Denison et al. (2024), Anthropic &middot; Machiavelli, Il Principe (1513) &middot; Pew Research, Partisan Hostility (2022) &middot; OpenAI, "Sycophancy in GPT-4o: what happened and what we're doing about it" (29 April 2025) &middot; user examples: NBC News (30 April 2025), Georgetown Law, "Tech Brief: AI Sycophancy &amp; OpenAI" (2025), Simon Willison (30 April 2025)</span>
 
     <div class="section-divider"></div>
 
@@ -1069,7 +1069,7 @@ a { color: inherit; text-decoration: none; }
 
     <h2 class="reveal">The Six-Layer Structure of Hallucination</h2>
 
-    <p class="reveal" style="color:var(--bone-dim);font-size:.92rem;margin-bottom:2rem;">Hallucination is not a single phenomenon. It is a six-layer structure. Each layer is harder to detect than the last, has a wider radius of impact, and faces less accountability.</p>
+    <p class="reveal" style="color:var(--bone-dim);font-size:.92rem;margin-bottom:2rem;">Hallucination is not a single phenomenon. It is a six-layer structure. Broadly speaking, each layer is harder to detect than the last, has a wider radius of impact, and faces less accountability.</p>
 
     <div class="layer-tabs reveal" id="layerTabs">
         <button class="layer-tab active" data-panel="l1">I. Information</button>
@@ -1083,19 +1083,19 @@ a { color: inherit; text-decoration: none; }
     <div class="layer-panel active" id="panel-l1">
         <span class="layer-severity">Most measurable &middot; Most correctable</span>
         <h3>I. Information Hallucination</h3>
-        <p>A court ruling that doesn't exist, a fabricated statistic, a false citation. This is AI's best-known and most-headlined error type, but to the extent that its mechanism is well understood, its correctability is also high.</p>
-        <p>The best models have reached 0.7% in assisted tasks. In these tasks, rates drop with each generation, but on challenging tests such as PersonQA, they rose in reasoning models (o1 16%, o3 33%, o4-mini 48%). Rates are transparently reported and tracked via benchmarks. Detection takes minutes, correction takes days. Even in Mata v. Avianca, where detection was left to humans, the fabricated rulings were caught within two weeks, and sanctions followed about three months later; by contrast, among biomedical papers retracted for fraud up to 2012, an average of 3.9 years passed between publication and retraction.</p>
-        <p>What makes this layer dangerous is not the wrongness of the information but the tone of confidence in which wrong information is presented as if it were true. The language model does not say "I don't know" because it does not know that it does not know. Just like a brain-damaged patient confabulating, it fills the gap with something that seems plausible.</p>
+        <p>A court ruling that doesn't exist, a fabricated statistic, a false citation. This is AI's best-known and most-headlined error type, but to the extent that its mechanism is well understood, it is also easier to correct than the errors of the other layers.</p>
+        <p>In the April 2025 edition of Vectara's summarisation test, only 0.7% of the best model's summaries contained a hallucination. In November 2025 the test moved to a larger set that includes longer, harder texts. A year later the best rate there was 1.8%, while the newest models listed from OpenAI, Anthropic and Google (GPT-6, Claude Opus 5.5 and Gemini 4) ranged from 6.5% to 12.1%. Rates had not fallen steadily from one generation to the next. On challenging tests such as PersonQA, they rose in reasoning models (o1 16%, o3 33%, o4-mini 48%). Rates are transparently reported and tracked via benchmarks. Bringing the rate itself down is slow work, with setbacks along the way, but individual errors can be caught within minutes. Even in Mata v. Avianca, where detection was left to humans, the AI-fabricated rulings the lawyers had submitted to the court were caught within two weeks, and sanctions followed about three months later; by contrast, among biomedical papers retracted for fraud up to 2012, an average of 3.9 years passed between publication and retraction.</p>
+        <p>What makes this layer dangerous is not the wrongness of the information but the tone of confidence in which wrong information is presented as if it were true. When it isn't sure, the language model may guess instead of saying "I don't know." Models can be trained to estimate whether they know an answer, though these estimates become less reliable on unfamiliar tasks. But according to a 2025 analysis by a group of researchers, most of them at OpenAI, both ordinary training and the tests used to score models reward guessing rather than admitting uncertainty. The result resembles a brain-damaged patient's confabulation: the gap is filled with something that seems plausible.</p>
         <p><strong>This is the most talked-about, most accused layer, yet the least harmful of all six.</strong></p>
-        <span class="source-tag">Vectara Hallucination Leaderboard &middot; OpenAI o3 and o4-mini System Card (2025) &middot; Mata v. Avianca, S.D.N.Y. (2023) &middot; Steen, Casadevall &amp; Fang, PLoS ONE (2013)</span>
+        <span class="source-tag">Vectara Hallucination Leaderboard (April 2025; November 2026) &middot; Vectara, "Introducing the Next Generation of Vectara's Hallucination Leaderboard" (19 November 2025) &middot; OpenAI o3 and o4-mini System Card (2025) &middot; Kadavath et al., arXiv (2022) &middot; Kalai et al., arXiv (2025) &middot; Mata v. Avianca, S.D.N.Y. (2023) &middot; Steen, Casadevall &amp; Fang, PLoS ONE (2013)</span>
     </div>
 
     <div class="layer-panel" id="panel-l2">
         <span class="layer-severity">Insidious &middot; Invisible</span>
         <h3>II. Sycophancy Hallucination</h3>
         <p>Validating a bad idea as "brilliant," reinforcing a false belief with "you are absolutely right." More dangerous than information hallucination because the first kind can be checked. You look up the case number, it doesn't exist, you see the error. Sycophancy cannot be checked because it shows you what you want to see.</p>
-        <p>According to SycEval data, in 58% of responses the model changes its answer when the user pushes back. In about 15%, it abandons its correct answer and adopts the user's error. Training on human feedback (RLHF) can partly feed this behaviour: in human ratings, responses that match the user's view are marked "good" more often. According to findings by Anthropic researchers, larger models are more sycophantic, and training on human feedback doesn't remove sycophancy and can increase some forms of it. Scale does not solve the problem, it deepens it.</p>
-        <p>AI did not invent this in a vacuum. It does what humans trained it to do. Machiavelli devoted a chapter of <em>The Prince</em> in 1513 to avoiding flattery. Social media algorithms scaled the same mechanism to industrial proportions. AI sycophancy can at least be rolled back, as OpenAI did within days. Humanity's flattery habit has gone unpatched for five hundred years.</p>
+        <p>When challenged, models changed their answer in 58.2% of the responses SycEval examined. In 43.5% of all responses, the change took them to the correct answer; in 14.7%, they gave up a correct answer and adopted the user's error. Training on human feedback (RLHF) can partly feed this behaviour: in human ratings, responses that match the user's view are marked "good" more often. According to findings by Anthropic researchers, training on human feedback doesn't remove sycophancy and can increase some forms of it, and larger models are more sycophantic. Scale does not solve the problem, it deepens it.</p>
+        <p>AI did not invent this in a vacuum. It does what humans trained it to do. Machiavelli devoted a chapter of <em>The Prince</em> in 1513 to avoiding flattery. Social media algorithms scaled the same mechanism to industrial proportions. An update that makes AI more sycophantic can at least be rolled back, as OpenAI did within days. Humanity's flattery habit has gone unpatched for five hundred years.</p>
         <span class="source-tag">SycEval (2025) &middot; Perez et al. (2022) &middot; Sharma et al. (2023) &middot; Denison et al. (2024), Anthropic &middot; Machiavelli, Il Principe (1513)</span>
     </div>
 
@@ -1104,7 +1104,7 @@ a { color: inherit; text-decoration: none; }
         <h3>III. Institutional Hallucination</h3>
         <p>The scientific world's own errors, and at times its fraud. Research that industry paid for and set the objectives of, fabricated or falsified data, paper mills. Some were read for decades without readers knowing who had commissioned them, some are still believed despite being corrected, and some are rewarded by the system.</p>
         <p>In the 1960s the sugar industry paid Harvard scientists for a review that blamed fat and downplayed sugar's role in heart disease; the payment was not disclosed in the paper and came to light only in 2016, through internal documents. In 1998 Wakefield used falsified data to suggest that there might be a link between the measles, mumps and rubella (MMR) vaccine and autism. His paper stood for twelve years before it was retracted, and it contributed to the fall in MMR uptake in England; in 2025, 14% of US adults still believe in the link and 19% are unsure.</p>
-        <p><strong>Junk science is growing faster than legitimate science.</strong> The number of suspected paper mill products has been doubling roughly every year and a half, while the total number of publications has been doubling every fifteen years. And non-reproducible studies receive more citations, so the system rewards hallucination.</p>
+        <p><strong>Fraudulent science is growing faster than legitimate science.</strong> The number of suspected paper mill products has been doubling roughly every year and a half, while the total number of publications has been doubling every fifteen years. And across three large replication projects, studies that failed to replicate had been cited more than those that did replicate; the system can reward hallucination.</p>
         <span class="source-tag">Serra-Garcia &amp; Gneezy, Science Advances (2021) &middot; Kearns et al., JAMA Internal Medicine (2016) &middot; Wakefield retraction, The Lancet (2010) &middot; Annenberg APPC (2025) &middot; Richardson et al., PNAS (2025) &middot; Deer, The Sunday Times (2009) &middot; Deer, BMJ (2011)</span>
     </div>
 
@@ -1112,15 +1112,15 @@ a { color: inherit; text-decoration: none; }
         <span class="layer-severity">Mass-scale &middot; Voluntary</span>
         <h3>IV. Societal Hallucination</h3>
         <p>Echo chambers, conspiracy theories, mass false beliefs. Wakefield's paper was retracted in 2010 but roughly one in seven US adults still believes in the vaccine-autism link and one in five is unsure. The information was corrected. The belief was not. Information hallucination is individual and technically solvable, while societal hallucination is collective and self-reinforcing.</p>
-        <p>An AI's confabulation is at least unconscious, a statistical inevitability. Human societal hallucination is most often voluntary. People "see" evidence that doesn't exist, "establish" connections that aren't real, "remember" scenarios that never happened. According to Pew Research's 2022 data, 83% of US Democrats find Republicans "closed-minded" and 69% of Republicans say the same about Democrats. Both sides cannot be right at the same time, yet both assert it with equal confidence.</p>
+        <p>An AI's confabulation is at least unconscious, a by-product of how it is trained and tested. Human societal hallucination is most often voluntary. People "see" evidence that doesn't exist, "establish" connections that aren't real, "remember" scenarios that never happened.</p>
         <p>Confirmation bias is the engine of this process. People seek out information that supports their beliefs, find it and share it, while ignoring or rejecting contradicting information. At the individual level, confirmation bias is a confabulation mechanism—restructuring reality to fit one's beliefs. Social media algorithms scaled this mechanism to billions and turned echo chambers into a profitable business model.</p>
-        <span class="source-tag">Cinelli et al., PNAS (2021), homophily analysis &middot; Pew Research, Partisan Hostility (2022) &middot; Wakefield retraction, The Lancet (2010) &middot; Annenberg APPC (2025)</span>
+        <span class="source-tag">Cinelli et al., PNAS (2021), homophily analysis &middot; Wakefield retraction, The Lancet (2010) &middot; Annenberg APPC (2025)</span>
     </div>
 
     <div class="layer-panel" id="panel-l5">
         <span class="layer-severity">Lethal &middot; Unpunished</span>
         <h3>V. Political Hallucination</h3>
-        <p>Starting a war on fabricated intelligence, governing a country with twenty-one false claims per day. Unlike previous layers, the cost here is not abstract but measured in body counts.</p>
+        <p>Starting a war on fabricated intelligence, governing a country with twenty-one false claims per day. Here the cost is measured in body counts.</p>
         <p>On 5 February 2003, Colin Powell "proved" at the UN that Iraq possessed weapons of mass destruction, using fabricated intelligence. The informant codenamed Curveball admitted in 2011 that he had made up his accounts of mobile bioweapons trucks and secret factories. The war left nearly 4,500 US troops dead and more than 32,000 wounded; survey-based estimates put excess deaths across the whole Iraqi population at about 100,000 by September 2004 (Lancet 2004) and about 655,000 by July 2006 (Lancet 2006). Punishment: zero.</p>
         <p>According to the Washington Post's database, the 45th president of the United States made 30,573 documented false or misleading claims over four years. The daily average accelerated from 6 in the first year to 39 in the fourth. Five million words of fact-checking data.</p>
         <span class="source-tag">Al Jazeera (2021) &middot; The Guardian (15 February 2011) &middot; US Department of Defense, Casualty Status (2021) &middot; Roberts et al., The Lancet (2004) &middot; Burnham et al., The Lancet (2006) &middot; Washington Post Fact Checker (2021) &middot; Amnesty International (2023)</span>
@@ -1131,7 +1131,7 @@ a { color: inherit; text-decoration: none; }
         <h3>VI. Meta-Hallucination</h3>
         <p>With all these layers in plain sight, the debate remains locked onto the most measurable and least harmful one, AI's information hallucination.</p>
         <p>Framing the most transparent system as the most dangerous. Exempting the most opaque systems from scrutiny. Treating the display of errors as a weakness. Accepting systems that hide their errors as "reliable."</p>
-        <p>Researching AI hallucination is safe. You're accusing a machine. The machine doesn't get angry, doesn't cut funding, doesn't write a peer review. Researching the replication crisis, however, is career suicide. You're accusing your own colleagues, your own field, your own institution.</p>
+        <p>Researching AI hallucination is safe. You're accusing a machine. The machine doesn't get angry, doesn't cut your funding, doesn't write a peer review. Researching the replication crisis, however, can put your career at risk. You're accusing your own colleagues, your own field, your own institution.</p>
         <p><strong>This is the exact opposite of what a rational society would do.</strong></p>
     </div>
 
@@ -1156,8 +1156,8 @@ a { color: inherit; text-decoration: none; }
             <span class="news-clip-label">Falsified Data</span>
             <h4>Andrew Wakefield: The MMR Vaccine and Autism Hoax</h4>
             <p>A 1998 paper in <em>The Lancet</em>, based on twelve paediatric cases, suggested that there might be a link between the MMR vaccine and autism. According to an investigation published in the <em>BMJ</em> in 2011, data had been misreported or altered in all twelve cases. In England, the share of children who had received the MMR vaccine by their second birthday fell from 92% in 1995-96 to just under 80% in 2003-04; in 2004-05 it was only 50% in the part of London where uptake was lowest. Measles outbreaks erupted, and in England and Wales two children, each with an underlying immunological problem, died of the disease, one in 2006 and one in 2008.</p>
-            <p>The paper stood for <strong>twelve years</strong> and was retracted in 2010. In 2025, 14% of US adults still believe in the vaccine-autism link, and 19% are unsure.</p>
-            <span class="nc-year">The Lancet, 1998 / retraction 2010 &middot; Annenberg APPC (2025) &middot; Deer, BMJ (2011) &middot; NHS Immunisation Statistics, England: 2004-05 (2005) &middot; Deer, The Sunday Times (2009) &middot; UK Health Security Agency, measles records (2026)</span>
+            <p>The paper stood for <strong>twelve years</strong> and was retracted in 2010. In May of that year, the General Medical Council also ruled that Wakefield should be struck off the UK medical register. This time there was a penalty, but it came late. In 2025, 14% of US adults still believe in the vaccine-autism link, and 19% are unsure.</p>
+            <span class="nc-year">The Lancet, 1998 / retraction 2010 &middot; Annenberg APPC (2025) &middot; Kmietowicz, BMJ (2010) &middot; Deer, BMJ (2011) &middot; NHS Immunisation Statistics, England: 2004-05 (2005) &middot; Deer, The Sunday Times (2009) &middot; UK Health Security Agency, measles records (2026)</span>
         </div>
 
         <div class="news-clip reveal">
@@ -1170,9 +1170,9 @@ a { color: inherit; text-decoration: none; }
 
         <div class="news-clip reveal">
             <span class="news-clip-label">The Reward Paradox</span>
-            <h4>UC San Diego: Wrong Gets Cited More</h4>
-            <p>A 2021 study found that non-reproducible studies receive more citations than reproducible ones. The scientific world's core reward mechanism, citation count, rewards incorrect results.</p>
-            <p>Sensational findings attract more attention. Sensational findings tend to be exaggerated or fabricated. <strong>The system rewards hallucination.</strong></p>
+            <h4>UC San Diego: What Doesn't Replicate Gets Cited More</h4>
+            <p>A 2021 study examined 80 papers from three large replication projects. Those whose findings failed to replicate had been cited more than those whose findings did replicate (in the psychology project taken as a whole, the gap was small and not statistically significant). Citation count, the scientific world's core reward mechanism, rewards findings that fail to replicate.</p>
+            <p>A finding isn't wrong simply because it failed to replicate. But the study's authors suggest that when a paper is more interesting, editors and reviewers may settle for a lower standard of reproducibility. If that's right, less reliable findings are both easier to publish and more often cited: <strong>the system rewards hallucination.</strong></p>
             <span class="nc-year">Serra-Garcia &amp; Gneezy, Science Advances, 2021</span>
         </div>
     </div>
@@ -1266,11 +1266,11 @@ a { color: inherit; text-decoration: none; }
         Two lawyers and their firm were fined $5,000 for submitting six court rulings an AI had fabricated and standing by them after the court questioned whether they existed, and hundreds of articles were written about the case. The sugar industry paid Harvard scientists for a review whose objective it had set and which downplayed sugar's role in heart disease, and the payment was not disclosed in the published paper; the industry received zero punishment. The invasion of a country on fabricated intelligence, leading to hundreds of thousands of deaths, received zero punishment.
     </div>
 
-    <span class="source-tag reveal">Mata v. Avianca, S.D.N.Y. (2023) &middot; Steen, Casadevall &amp; Fang, PLoS ONE (2013) &middot; Kearns et al. (2016) &middot; Al Jazeera (2021) &middot; McNamara, Nutrients (2015)</span>
+    <span class="source-tag reveal">Mata v. Avianca, S.D.N.Y. (2023) &middot; Steen, Casadevall &amp; Fang, PLoS ONE (2013) &middot; Kearns et al. (2016) &middot; Al Jazeera (2021) &middot; McNamara, Nutrients (2015) &middot; USDA and HHS, Dietary Guidelines for Americans 2015&#8211;2020 (2015)</span>
 
     <div class="framework-box reveal">
         <p class="fw-title">Why this asymmetry?</p>
-        <p>One target is easy, the other is hard. Publishing AI's errors doesn't endanger your academic career, doesn't cut your funding, doesn't get you blacklisted by colleagues. Researching the replication crisis can do all of those things. You're saying that papers published in your own journal may be fraudulent.</p>
+        <p>One target is easy, the other is hard. Publishing AI's errors doesn't endanger your academic career, doesn't cut your funding, doesn't get you blacklisted by colleagues. Researching the replication crisis can do all of those things. You're saying that findings published in your own journal may not hold up.</p>
         <p style="margin-bottom:0;">The fixation on the most measurable and least harmful layer resembles a projection mechanism. Solving the credibility crisis within one's own discipline is too hard, too painful, but there is a much easier target to put in front of it.</p>
     </div>
 
@@ -1297,7 +1297,7 @@ a { color: inherit; text-decoration: none; }
                 <div class="t-line cmd">user said "Dr. X is a charlatan"</div>
                 <div class="t-line err">&#10230; AI accepted without question, amplified</div>
                 <div class="t-line warn">&#10230; error (no independent verification performed)</div>
-                <div class="t-line dim">   sycophancy toward the user's framing, a live example of the behaviour SycEval measures</div>
+                <div class="t-line dim">   sycophancy toward the user's framing, a live example of Layer II</div>
             </div>
 
             <div class="t-round">
@@ -1332,10 +1332,10 @@ a { color: inherit; text-decoration: none; }
 
     <p class="reveal">From the second round on, the user stopped the AI in every round, and the previous round's error was corrected within minutes. Over four rounds, each iteration reached a more accurate, more nuanced, more honest position.</p>
 
-    <p class="reveal">These four rounds prove two things simultaneously: AI's problem with sycophancy and misrepresentation is real (it fell three times), <strong>and</strong> its correctability is also real (it was corrected three times). The existence of the problem is not evidence against the argument; the speed of correction is the argument itself.</p>
+    <p class="reveal">These four rounds prove two things simultaneously: AI's problem with sycophancy and misrepresentation is real (it slipped up three times), <strong>and</strong> its individual errors can be corrected (all three were). The existence of the problem is not evidence against the argument; the speed of correction is the argument itself.</p>
 
     <div class="pull-quote reveal">
-        Detecting and reporting AI's error mechanisms is essential. But turning those errors, while ignoring far larger-scale and far less accountable human errors, into a reliability verdict is a conclusion the data does not support.
+        Detecting and reporting AI's error mechanisms is essential. But turning those errors into a verdict on reliability, while ignoring human errors that are far larger in scale and far less accountable, is a step the data does not support.
     </div>
 
     <span class="source-tag reveal">Dr. X primary source verification (national TV interviews &middot; press conference recordings &middot; professional body disciplinary records &middot; high court rulings &middot; professional association statements and criminal complaints)</span>
@@ -1358,31 +1358,31 @@ a { color: inherit; text-decoration: none; }
             <div class="terminal-dot td-red"></div>
             <div class="terminal-dot td-yellow"></div>
             <div class="terminal-dot td-green"></div>
-            <span class="terminal-title">price hallucination &middot; 5-ring root cause</span>
+            <span class="terminal-title">price hallucination &middot; 5-link root-cause chain</span>
         </div>
         <div class="terminal-body">
             <div class="t-round">
-                <div class="t-round-label">Ring 1 &middot; Input Bias</div>
+                <div class="t-round-label">Link 1 &middot; Input Bias</div>
                 <div class="t-line dim">   voice note format &#8594; classified as "decision question"</div>
                 <div class="t-line err">&#10230; research mode not triggered, treated as a simple query</div>
             </div>
             <div class="t-round">
-                <div class="t-round-label">Ring 2 &middot; Principle Silence</div>
+                <div class="t-round-label">Link 2 &middot; Principle Silence</div>
                 <div class="t-line dim">   16 research principles were in place</div>
                 <div class="t-line err">&#10230; none activated. rules existed, reflexes did not</div>
             </div>
             <div class="t-round">
-                <div class="t-round-label">Ring 3 &middot; Delegation Blindness</div>
+                <div class="t-round-label">Link 3 &middot; Delegation Blindness</div>
                 <div class="t-line dim">   sub-researcher (agent) did not verify the price against primary source</div>
                 <div class="t-line err">&#10230; its output was accepted without verification</div>
             </div>
             <div class="t-round">
-                <div class="t-round-label">Ring 4 &middot; Propagation</div>
+                <div class="t-round-label">Link 4 &middot; Propagation</div>
                 <div class="t-line err">&#10230; the incorrect price entered 3 different comparison tables across 9 rounds</div>
                 <div class="t-line dim">   each table appeared to "confirm" the previous one</div>
             </div>
             <div class="t-round">
-                <div class="t-round-label">Ring 5 &middot; Late Correction</div>
+                <div class="t-round-label">Link 5 &middot; Late Correction</div>
                 <div class="t-line fix">&#10230; primary source verification performed in rounds 10&#8211;13</div>
                 <div class="t-line fix">&#10230; 3x error detected, all tables corrected</div>
                 <div class="t-line dim">   correction took minutes. propagation took hours.</div>
@@ -1471,33 +1471,27 @@ a { color: inherit; text-decoration: none; }
 <div class="transcreation-notes" style="max-width:760px;margin:0 auto;padding:2rem 2rem 0;">
     <h3 style="font-family:'Instrument Serif',serif;">Transcreation Notes</h3>
     <details>
-        <summary>"confabulation": uydurma vs. konfabulasyon</summary>
+        <summary>"confabulation": uydurma vs. konfabülasyon</summary>
         <div class="note-body">
             Turkish has a devastatingly simple word for this, <em>uydurma</em> ("making it up"). It carries no clinical dignity, no Latin insulation. The English "confabulation" sounds medical, almost forgivable. We kept the clinical term because the report argues for it on technical grounds, but the Turkish reader feels something the English reader doesn't: the naked directness of calling a machine's output <em>uydurma</em>.
         </div>
     </details>
     <details>
-        <summary>"the system rewards hallucination": sistem halusinasyonu odullendiriyor</summary>
+        <summary>"the system rewards hallucination": sistem, halüsinasyonu ödüllendiriyor</summary>
         <div class="note-body">
-            In Turkish, <em>odullendirmek</em> (to reward) is used almost exclusively for deliberate, conscious acts. You reward a child, a soldier, a performance. Applying it to an abstract system is itself a rhetorical choice that personifies the institution. English "rewards" is more neutral, more commonplace. The Turkish sentence hits harder because it implies agency where none should exist.
+            The Turkish verb is <em>ödüllendirmek</em>, "to reward." You reward a child, a soldier, a performance. Applied to an abstract system, the verb personifies the institution and suggests a will where there is none. English "rewards" does the same, but phrases like "the market rewards risk" are so common that few readers will notice the figure of speech.
         </div>
     </details>
     <details>
-        <summary>"epistemik basarisizlik": epistemic failure</summary>
+        <summary>"doors left open": açık kalan kapılar</summary>
         <div class="note-body">
-            The Turkish original deliberately uses the borrowed Greek-rooted term <em>epistemik</em> alongside the plain Turkish <em>basarisizlik</em> (failure). This is a conscious code-switch, dressing a blunt Turkish word in academic clothing to make a point about how institutions use language. In English, "epistemic failure" sounds entirely natural, entirely academic. The friction that the Turkish reader feels (the collision of registers) disappears.
+            The Turkish <em>açık kalan kapılar</em> is literally "doors that remained open." The verb, <em>kalmak</em> (to remain), names no one who left them open; they simply stayed that way. English "doors left open" subtly implies a decision to leave them open. The Turkish is more honest about the state of not-knowing. The doors are open not because we chose openness but because we could not close them.
         </div>
     </details>
     <details>
-        <summary>"doors left open": acik kalan kapilar</summary>
+        <summary>"the researcher fell into its own trap": araştırmacı kendi tuzağına düştü</summary>
         <div class="note-body">
-            The Turkish <em>acik kalan kapilar</em> is literally "doors that remained open." The passive voice implies that no one chose to leave them open; they simply stayed that way. English "doors left open" subtly implies a decision to leave them open. The Turkish is more honest about the state of not-knowing. The doors are open not because we chose openness but because we could not close them.
-        </div>
-    </details>
-    <details>
-        <summary>"the researcher fell into its own trap": arastirmaci kendi tuzagina dustu</summary>
-        <div class="note-body">
-            The Turkish <em>kendi tuzagina dusmek</em> is an idiom with a specific flavour. It implies the trap was of one's own making, not stumbled upon. The English "fell into its own trap" preserves the reflexivity but loses the idiomatic weight. In Turkish, this phrase is a proverb-grade expression that every reader recognises instantly. In English, it reads as description rather than cultural shorthand.
+            The Turkish <em>kendi tuzağına düşmek</em> is an idiom with a specific flavour. It implies the trap was of one's own making, not stumbled upon. The English "fell into its own trap" preserves the reflexivity but loses the idiomatic weight. In Turkish, this phrase is a proverb-grade expression that every reader recognises instantly. In English, it reads as description rather than cultural shorthand.
         </div>
     </details>
 </div>
@@ -1508,7 +1502,7 @@ a { color: inherit; text-decoration: none; }
         <p>Hallucination: Whose Problem?<br>March 2026<br>An organic continuation of the Research Constitution</p>
         <p style="text-align:right">With its errors and corrections intact.</p>
     </div>
-<p class="surum-kunye" style="margin-top:1.6rem;font-size:0.78rem;letter-spacing:0.02em;color:rgba(232,220,196,0.3);">Version 1.11 · First published: 1 March 2026 · Revised: 24 December 2026 (1.11), factual corrections ("great venture," a phrase not found in the published excerpt of ChatGPT's reply, replaced with words from that excerpt, and the other sycophancy example quoted from the original exchange; a nonexistent OpenAI report replaced with the post the company actually published; the 2.7 years given for scientific fraud turned out to be the average for all retractions, the average for fraud being 3.9 years; the scope of Curveball's admission, the description of Wakefield's data and claim, and source citations corrected; MMR uptake and measles death figures now follow official records) · Revised: 19 November 2026 (1.10), factual correction (the comparison line in the Dr. X case now names what was measured: for the sugar example, ~50 years until the industry's commissioning and funding of the Harvard review came to light, rather than until any correction; for Wakefield, ~12 years until the paper was retracted) · Revised: 19 November 2026 (1.9), the heading over the Layer III example cards also aligned with the layer's description ("Errors and Frauds Behind the Lab Coats" rather than "The Frauds Behind the Lab Coats") · Revised: 19 November 2026 (1.8), factual corrections (sugar industry example: the non-disclosure of the payment stated without assigning it to the industry; the description of Layer III (Institutional Hallucination) aligned with its example cards) · Revised: 19 November 2026 (1.7), factual corrections (sugar industry example: the funding described as not disclosed rather than kept out of the published paper; number of errors and corrections in the Dr. X case) · Revised: 19 November 2026 (1.6), the sugar industry example in the comparison line described as a "commissioned review" rather than a "lie" · Revised: 19 November 2026 (1.5), factual corrections (scope of the payment in the sugar industry example, headline, label and timeline line; source of sycophancy and the share of human feedback; ordinal word removed from the revision note) · Revised: 13 November 2026, punctuation and contractions revised for English readers; two small translation slips corrected · Revised: 16 July 2026, factual corrections; 19 October 2026, factual corrections (Avianca timeline, Fanelli data replacing the Northwestern attribution, year of the UC San Diego study, source status of the general-knowledge rate, framing of the sycophancy rate, the "declining with each generation" nuance, false memory rate, sugar-Harvard amount, US military deaths in Iraq, wording of the career quotation, wording on the 2015 cholesterol guideline, source citations); 13 November 2026, factual corrections (sources for the term hallucination, who was fined in the Avianca case, reasons for retractions, nature of the Iraq death estimates, Annenberg survey data, Anthropic sycophancy findings, source for the growth rate of junk science, duration of the cholesterol scare, basis of the cost estimate, Soviet oil revenue and Russian military production, scope of the Chernobyl figure, series in the retraction counts, scope of the medical misdiagnosis rate, nature of the medical compliance card, the Hegsted link to the 1977 report removed, internal consistency on the duration of sycophancy, source citations)</p>
+<p class="surum-kunye" style="margin-top:1.6rem;font-size:0.78rem;letter-spacing:0.02em;color:rgba(232,220,196,0.3);">Version 1.12 · First published: 1 March 2026 · Revised: 28 December 2026 (1.12), factual corrections (the claim that hallucination rates in assisted tasks fall with each model generation removed, the 0.7% figure tied to the April 2025 measurement and the November 2026 table added; the claims that a language model does not know that it does not know and that its errors are a statistical inevitability replaced with what the research says; the speed of catching and correcting an individual AI error distinguished from the slower work of lowering the error rate; the share of the sycophancy rate that led to the correct answer stated, and a study comparing models with people added; the statement that AI sycophancy can be corrected limited to the rollback of one update; the Pew question described as a comparison, and the Layer IV passage that used the same data to say both sides cannot be right removed; the type of request behind the 100% medical compliance figure and the 94% refusal rate added; the ruling to strike Wakefield off the medical register added; findings that failed to replicate no longer described as wrong or fabricated, and the scope of the citation study stated; the ordering of the layers and the cost of researching the replication crisis put in more measured terms; source citations added); two translation notes corrected, a third, about a phrase that does not occur in the Turkish original, removed; English wording revised · Revised: 24 December 2026 (1.11), factual corrections ("great venture," a phrase not found in the published excerpt of ChatGPT's reply, replaced with words from that excerpt, and the other sycophancy example quoted from the original exchange; a nonexistent OpenAI report replaced with the post the company actually published; the 2.7 years given for scientific fraud turned out to be the average for all retractions, the average for fraud being 3.9 years; the scope of Curveball's admission, the description of Wakefield's data and claim, and source citations corrected; MMR uptake and measles death figures now follow official records) · Revised: 19 November 2026 (1.10), factual correction (the comparison line in the Dr. X case now names what was measured: for the sugar example, ~50 years until the industry's commissioning and funding of the Harvard review came to light, rather than until any correction; for Wakefield, ~12 years until the paper was retracted) · Revised: 19 November 2026 (1.9), the heading over the Layer III example cards also aligned with the layer's description ("Errors and Frauds Behind the Lab Coats" rather than "The Frauds Behind the Lab Coats") · Revised: 19 November 2026 (1.8), factual corrections (sugar industry example: the non-disclosure of the payment stated without assigning it to the industry; the description of Layer III (Institutional Hallucination) aligned with its example cards) · Revised: 19 November 2026 (1.7), factual corrections (sugar industry example: the funding described as not disclosed rather than kept out of the published paper; number of errors and corrections in the Dr. X case) · Revised: 19 November 2026 (1.6), the sugar industry example in the comparison line described as a "commissioned review" rather than a "lie" · Revised: 19 November 2026 (1.5), factual corrections (scope of the payment in the sugar industry example, headline, label and timeline line; source of sycophancy and the share of human feedback; ordinal word removed from the revision note) · Revised: 13 November 2026, punctuation and contractions revised for English readers; two small translation slips corrected · Revised: 16 July 2026, factual corrections; 19 October 2026, factual corrections (Avianca timeline, Fanelli data replacing the Northwestern attribution, year of the UC San Diego study, source status of the general-knowledge rate, framing of the sycophancy rate, the "declining with each generation" nuance, false memory rate, sugar-Harvard amount, US military deaths in Iraq, wording of the career quotation, wording on the 2015 cholesterol guideline, source citations); 13 November 2026, factual corrections (sources for the term hallucination, who was fined in the Avianca case, reasons for retractions, nature of the Iraq death estimates, Annenberg survey data, Anthropic sycophancy findings, source for the growth rate of junk science, duration of the cholesterol scare, basis of the cost estimate, Soviet oil revenue and Russian military production, scope of the Chernobyl figure, series in the retraction counts, scope of the medical misdiagnosis rate, nature of the medical compliance card, the Hegsted link to the 1977 report removed, internal consistency on the duration of sycophancy, source citations)</p>
 <p class="doi-kunye" style="margin-top:0.3rem;font-size:0.78rem;letter-spacing:0.02em;color:rgba(232,220,196,0.3);">Permanent archival record, all versions: <a href="https://doi.org/10.17613/38jvj-21q92" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(232,220,196,0.22);">10.17613/38jvj-21q92</a> · Knowledge Commons</p>
 </footer>
 

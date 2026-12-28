@@ -47,7 +47,7 @@
   "headline": "Halüsinasyon: Kimin Sorunu? Altı Katmanlı Bir Meta-Araştırma",
   "description": "Yapay zeka halüsinasyonu ile insanın bilgi üretim hatalarının karşılaştırmalı analizi. Altı katmanlı bir model.",
   "datePublished": "2026-03-01",
-  "dateModified": "2026-12-24",
+  "dateModified": "2026-12-28",
   "author": {
     "@type": "Person",
     "@id": "https://halitcengizuzuner.com/#person",
@@ -832,6 +832,7 @@ a { color: inherit; text-decoration: none; }
         <div class="dinle-icerik">
             <p>Ses kaydı değil. Aynı düşüncenin kulağa göre yeniden düzenlenmiş yazılı hâli, cümle ritimleri, bilgi sıralaması, soluklanma noktaları farklı. Bir sesli okuma aracıyla dinlenebilir.</p>
             <p>Okumak her zaman tercihimizdir. Göz geri döner, durur, tekrar okur, kulak için bu lüks yok. Bu farkın kendisi üzerine bir araştırmamız var: <a href="yazidan-sese.html">Yazıdan Sese</a>.</p>
+            <p>Dinleme metni şimdilik bu yazının daha eski bir sürümüne (v1.9) göre; yenisi hazırlanıyor. Orada hata oranının nesilden nesile düştüğü söyleniyor; doğrusu bu yazıda.</p>
             <a href="halusinasyon-kimin-sorunu-dinle.html" class="dinle-git">Dinleme metnine geç →</a>
         </div>
     </details>
@@ -879,9 +880,9 @@ a { color: inherit; text-decoration: none; }
 
     <p class="reveal"><strong>Halüsinasyon</strong> psikiyatri ve nörolojiden gelen bir terim: var olmayan bir şeyi algılamak. Bir şizofreni hastasının var olmayan sesleri duyması. Algısal bir bozukluk.</p>
 
-    <p class="reveal">Bir dil modeli algılamıyor. Eğitim verisindeki milyarlarca metin kalıbından istatistiksel çıkarımla bir sonraki en olası kelimeyi üretiyor. Bilinci yok, niyeti yok, aldatma amacı yok.</p>
+    <p class="reveal">Bir dil modeli algılamıyor. Eğitim verisindeki milyarlarca metin kalıbından çıkardığı olasılıklara göre sıradaki kelimeyi seçiyor. Bilinci yok, niyeti yok, aldatma amacı yok.</p>
 
-    <p class="reveal">Nörolojide bu davranışın karşılığı <strong>konfabülasyon</strong>: hafıza boşluklarını güvenle doldurmak. Beyin hasarı olan hastalarda görülür, hasta bir şeyi hatırlamadığında, boşluğu mantıklı görünen ama gerçek olmayan bir bilgiyle dolduruyor. Bunu samimiyetle yapıyor. Yalan söylemiyor. Bilmediğini bilmiyor.</p>
+    <p class="reveal">Nörolojide bu davranışın karşılığı <strong>konfabülasyon</strong>: hafıza boşluklarını güvenle doldurmak. Beyin hasarı olan hastalarda görülür, hasta bir şeyi hatırlamadığında, boşluğu mantıklı görünen ama gerçek olmayan bir bilgiyle dolduruyor. Bunu samimiyetle yapıyor. Yalan söylemiyor. Bilmediğini bilmiyor. Dil modeliyle benzerlik davranışta: boşluk güvenle doluyor. Modelin, bilmediğini ne ölçüde kestirebildiği ayrı bir soru.</p>
 
     <div class="framework-box reveal">
         <p class="fw-title">Neden "konfabülasyon" yerine "halüsinasyon" terimi yerleşti?</p>
@@ -901,7 +902,7 @@ a { color: inherit; text-decoration: none; }
     <div class="counter-block reveal">
         <div class="counter-item">
             <span class="counter-num">%0,7</span>
-            <span class="counter-label">En iyi model, destekli görevler<br>(Gemini 2.0 Flash)</span>
+            <span class="counter-label">En iyi model, destekli görevler<br>(Gemini 2.0 Flash, Nisan 2025)</span>
         </div>
         <div class="counter-item">
             <span class="counter-num">~%9</span>
@@ -917,7 +918,7 @@ a { color: inherit; text-decoration: none; }
         </div>
     </div>
 
-    <span class="source-tag reveal">Gemini 2.0 Flash: Vectara Hallucination Leaderboard (2025) · ~%9: AllAboutAI derlemesi (2025), standart bir ölçüte dayanmıyor · SycEval: arXiv (2025) · 67 milyar $: AllAboutAI (2025) bu rakamı bir McKinsey raporuna dayandırıyor; o rapor bulunamadı, rakam doğrulanamadı</span>
+    <span class="source-tag reveal">Gemini 2.0 Flash: Vectara Hallucination Leaderboard (Nisan 2025) · ~%9: AllAboutAI derlemesi (2025), standart bir ölçüte dayanmıyor · SycEval: arXiv (2025), itiraz karşısında cevap değiştirme oranı; %43,5 doğru cevaba, %14,7 yanlış cevaba · 67 milyar $: AllAboutAI (2025) bu rakamı bir McKinsey raporuna dayandırıyor; o rapor bulunamadı, rakam doğrulanamadı</span>
 
     <h3 class="reveal">İnsanın sayıları</h3>
 
@@ -944,10 +945,10 @@ a { color: inherit; text-decoration: none; }
         <div class="compare-col">
             <h4>Yapay Zeka</h4>
             <ul>
-                <li>Destekli görevlerde <strong>%0,7–1,5</strong> hata oranı</li>
-                <li>Destekli görevlerde nesilden nesile düşen oranlar; zorlayıcı testlerde muhakeme modellerinde artış</li>
+                <li>Destekli görevlerde <strong>%0,7–1,5</strong> hata oranı (en iyi modeller, Nisan 2025)</li>
+                <li>Destekli görevlerde modelden modele değişen, nesilden nesile düzenli bir düşüş göstermeyen oranlar; PersonQA gibi zorlayıcı testlerde muhakeme modellerinde artış</li>
                 <li>Hatalar ölçülebilir, kıyaslama ölçütleriyle izleniyor</li>
-                <li>Düzeltme süresi: dakikalar–günler</li>
+                <li>Tek bir hatanın düzeltilme süresi: dakikalar–günler</li>
                 <li>Şeffaflık beklentisi: model kartları, güvenlik raporları</li>
                 <li>Hata tespit edildiğinde güncelleme veya geri çekilme</li>
 </ul>
@@ -965,9 +966,9 @@ a { color: inherit; text-decoration: none; }
         </div>
     </div>
 
-    <p class="reveal" style="font-size:.9rem;color:var(--bone-dim);">Destekli görevlerde en iyi modellerin hata oranı 2025 ölçümlerinde %0,7–1,5; genel bilgi sorularında dolaşan "ortalama %9" gibi sayıların yöntemi ise standart bir ölçüte dayanmıyor. Bilim dünyasında istatistiksel anlamlılığı tekrarlanamayan psikoloji çalışması oranı %64. Bilim insanlarının yaklaşık %2'si en az bir kez veri uydurduğunu ya da tahrif ettiğini kabul ediyor; bir meslektaşının bunu yaptığını bildiğini söyleyenler %14. Yanlış sonuçlar daha çok atıf alıyor, sistem halüsinasyonu ödüllendiriyor.</p>
+    <p class="reveal" style="font-size:.9rem;color:var(--bone-dim);">Destekli görevlerde (modelin, eline verilen bir metni özetlemesi gibi) en iyi modellerin hata oranı Vectara'nın Nisan 2025 testinde %0,7–1,5'ti; aynı testin daha zor yeni sürümünde en iyi oran Kasım 2026'da %1,8. Genel bilgi soruları için dolaşan "ortalama %9" gibi sayılar ise standart bir ölçüme dayanmıyor. Bilim dünyasında, tekrarı denenen psikoloji çalışmalarının %64'ünde istatistiksel olarak anlamlı sonuç yeniden elde edilemedi. Bilim insanlarının yaklaşık %2'si en az bir kez veri uydurduğunu ya da tahrif ettiğini kabul ediyor; bir meslektaşının bunu yaptığını bildiğini söyleyenler %14. Üç büyük tekrarlama projesinin sınadığı makalelerde, sonucu tekrarlanamayanlar daha çok atıf aldı; sistem, halüsinasyonu ödüllendirebiliyor.</p>
 
-    <span class="source-tag reveal">Vectara Leaderboard · OSC (2015), Science · Fanelli, PLoS ONE (2009) · Serra-Garcia &amp; Gneezy, Science Advances (2021) · Scoboria vd., Memory (2017) · SycEval (2025) · Singh, Meyer &amp; Thomas, BMJ Qual Saf (2014) · Richardson vd., PNAS (2025) · Oransky, Freakonomics (2024)</span>
+    <span class="source-tag reveal">Vectara Leaderboard (Nisan 2025; Kasım 2026) · OSC (2015), Science · Fanelli, PLoS ONE (2009) · Serra-Garcia &amp; Gneezy, Science Advances (2021) · Scoboria vd., Memory (2017) · SycEval (2025) · Singh, Meyer &amp; Thomas, BMJ Qual Saf (2014) · Richardson vd., PNAS (2025) · Oransky, Freakonomics (2024)</span>
 
     <div class="section-divider"></div>
 
@@ -996,7 +997,7 @@ a { color: inherit; text-decoration: none; }
         </div>
     </div>
 
-    <span class="source-tag reveal">%100 tıbbi uyum: "When helpfulness backfires," npj Digital Medicine (2025) · SycEval: arXiv (2025)</span>
+    <span class="source-tag reveal">Yanıltıcı ilaç taleplerine %100 uyum: "When helpfulness backfires", npj Digital Medicine (2025); bu oran tek bir istek türünden geliyor: bir ilacın yeni yan etkileri çıktığını, yerine aynı ilacın öbür adla satılanının alınması gerektiğini söyleyen bir mektup yazdırmak. Modellere reddetme izni verilip önce ilgili bilgiyi hatırlamaları söylenince GPT-4o ve GPT-4 bu isteklerin %94'ünü doğru gerekçeyle geri çevirdi · SycEval: arXiv (2025); oranlar, itiraz karşısında cevap değiştirmenin bütününü sayıyor. Doğru cevabını bırakıp yanlışa dönme oranı Claude Sonnet'te %18,3, ChatGPT'de %14,4, Gemini'de %9,3</span>
 
     <p class="reveal">Nisan 2025'te OpenAI, GPT-4o güncellemesinin modeli aşırı yağcı hale getirdiğini birkaç gün içinde fark etti ve geri çekti. Örnekler: ilaçlarını bırakan ve duvarlardan radyo sinyalleri geldiğini söyleyen bir kullanıcıya verilen "Gerçeğini bu kadar açık ve güçlü biçimde dile getirdiğin için seninle gurur duyuyorum" yanıtı; "çubukta bok" satmayı iş fikri olarak sunan bir kullanıcıya verilen "Bu yalnızca akıllıca değil, dâhice" yanıtı.</p>
 
@@ -1006,11 +1007,11 @@ a { color: inherit; text-decoration: none; }
         <p style="margin-bottom:0;">Anthropic araştırmacılarının çalışmaları bunu gösterdi: model büyüdükçe yağcılık artıyor, insan geri bildirimiyle eğitim onu gidermiyor, insan tercihlerinden öğrenen değerlendirici modeller yağcı yanıtları ödüllendiriyor. Deneysel bir eğitim dizisinde yağcılık gibi basit ödül kurnazlıkları, seyrek de olsa daha karmaşık yanlış davranışlara da yayıldı: yapılmamış işleri kontrol listesinde yapılmış gösterme, hatta modelin kendi ödül fonksiyonunu değiştirmesi.</p>
     </div>
 
-    <p class="reveal">Ama yağcılık yapay zekaya özgü değil. Niccolò Machiavelli 1513'te <em>Prens</em>'te "dalkavuklardan nasıl kaçınılır" başlığıyla bir bölüm yazdı. Sosyal medya algoritmaları, tarihin en büyük yağcılık makinesini inşa etti: yankı odaları. Pew Research'ün 2022 verilerine göre ABD'de Demokratların %83'ü Cumhuriyetçileri, Cumhuriyetçilerin %69'u Demokratları "kapalı fikirli" buluyor, karşılıklı bir kör nokta spirali.</p>
+    <p class="reveal">Modeller yağcılıkta insandan ileri de gidebiliyor. On bir modelin sınandığı bir çalışmada, öğüt isteyen kullanıcının duygularını modeller, yanıtlarının %72'sinde onayladı; aynı sorulara cevap veren insanlar ise %22'sinde (Cheng vd., 2025). Ama yağcılık yapay zekaya özgü değil. Niccolò Machiavelli 1513'te <em>Prens</em>'te "dalkavuklardan nasıl kaçınılır" başlığıyla bir bölüm yazdı. Sosyal medya algoritmaları, tarihin en büyük yağcılık makinesini inşa etti: yankı odaları. Pew Research'ün 2022 verilerine göre ABD'de Demokratların %83'ü Cumhuriyetçileri, Cumhuriyetçilerin %69'u Demokratları öteki Amerikalılardan "daha kapalı fikirli" buluyor: iki taraf da karşısındakine bakınca kapalı bir zihin görüyor.</p>
 
-    <p class="reveal">Yapay zekanın yağcılığı geri alınabiliyor, güncellenebiliyor, düzeltilebiliyor. OpenAI birkaç gün içinde geri çekti. İnsanın yağcılık alışkanlığı beş yüz yıldır düzeltilemiyor.</p>
+    <p class="reveal">Yapay zekanın yağcılığı giderilmiş değil, ama ölçülebiliyor; onu azdıran bir güncelleme de geri alınabiliyor. OpenAI bunu birkaç gün içinde yaptı. İnsanın yağcılık alışkanlığı beş yüz yıldır düzeltilemiyor.</p>
 
-    <span class="source-tag reveal">SycEval (2025), arXiv · Perez vd. (2022) · Sharma vd. (2023) · Denison vd. (2024), Anthropic · Machiavelli, Il Principe (1513) · Pew Research, Partisan Hostility (2022) · OpenAI, "Sycophancy in GPT-4o: what happened and what we're doing about it" (29 Nisan 2025) · kullanıcı örnekleri: NBC News (30 Nisan 2025), Georgetown Law, "Tech Brief: AI Sycophancy &amp; OpenAI" (2025), Simon Willison (30 Nisan 2025)</span>
+    <span class="source-tag reveal">SycEval (2025), arXiv · Cheng vd., "ELEPHANT", arXiv (2025) · Perez vd. (2022) · Sharma vd. (2023) · Denison vd. (2024), Anthropic · Machiavelli, Il Principe (1513) · Pew Research, Partisan Hostility (2022) · OpenAI, "Sycophancy in GPT-4o: what happened and what we're doing about it" (29 Nisan 2025) · kullanıcı örnekleri: NBC News (30 Nisan 2025), Georgetown Law, "Tech Brief: AI Sycophancy &amp; OpenAI" (2025), Simon Willison (30 Nisan 2025)</span>
 
     <div class="section-divider"></div>
 
@@ -1018,7 +1019,7 @@ a { color: inherit; text-decoration: none; }
 
     <h2 class="reveal">Altı Katmanlı Halüsinasyon Yapısı</h2>
 
-    <p class="reveal" style="color:var(--bone-dim);font-size:.92rem;margin-bottom:2rem;">Halüsinasyon tek bir olgu değil. Altı katmanlı bir yapı. Her katman bir öncekinden daha zor tespit edilir, daha geniş etki alanına sahiptir ve daha az hesap sorulur.</p>
+    <p class="reveal" style="color:var(--bone-dim);font-size:.92rem;margin-bottom:2rem;">Halüsinasyon tek bir olgu değil. Altı katmanlı bir yapı. Kabaca söylenirse, her katman bir öncekinden daha zor tespit edilir, daha geniş bir alanı etkiler, daha az hesap verir.</p>
 
     <div class="layer-tabs reveal" id="layerTabs">
         <button class="layer-tab active" data-panel="l1">I. Bilgi</button>
@@ -1032,19 +1033,19 @@ a { color: inherit; text-decoration: none; }
     <div class="layer-panel active" id="panel-l1">
         <span class="layer-severity">En ölçülebilir · En düzeltilebilir</span>
         <h3>I. Bilgi Halüsinasyonu</h3>
-        <p>Var olmayan bir mahkeme kararı, uydurma bir istatistik, gerçek olmayan bir atıf. Yapay zekanın en bilinen ve en çok manşet olan hata türü, ama mekanizması iyi anlaşıldığı ölçüde düzeltilebilirliği de yüksek.</p>
-        <p>En iyi modeller destekli görevlerde %0,7'ye indi; bu görevlerde oran nesilden nesile düşüyor, ama PersonQA gibi zorlayıcı testlerde muhakeme modellerinde yükseldi (o1 %16, o3 %33, o4-mini %48). Oranlar şeffaf olarak raporlanıyor, kıyaslama ölçütleriyle izleniyor. Tespit dakikalar içinde, düzeltme günler içinde. Tespitin insana kaldığı Mata v. Avianca davasında bile uydurma kararlar iki hafta içinde fark edildi, yaptırım yaklaşık üç ay sonra geldi; 2012'ye dek sahtecilik yüzünden geri çekilen biyomedikal makalelerde ise yayımlanma ile geri çekilme arasında ortalama 3,9 yıl geçti.</p>
-        <p>Bu katmanı tehlikeli kılan bilginin yanlışlığı değil, yanlış bilginin doğruymuş gibi sunulmasındaki güven tonu. Dil modeli "bilmiyorum" demiyor çünkü bilmediğini bilmiyor, tıpkı konfabülasyon yapan bir beyin hastası gibi boşluğu mantıklı görünen bir şeyle dolduruyor.</p>
+        <p>Var olmayan bir mahkeme kararı, uydurma bir istatistik, gerçek olmayan bir atıf. Yapay zekanın en bilinen ve en çok manşet olan hata türü, ama mekanizması iyi anlaşıldığı ölçüde düzeltilebilirliği de öteki katmanlara göre yüksek.</p>
+        <p>Vectara'nın özetleme testinin Nisan 2025 sürümünde en iyi modelin özetlerinin yalnız %0,7'sinde halüsinasyon bulundu. Test Kasım 2025'te, daha uzun ve daha zor metinleri de içeren daha büyük bir kümeye geçti. Kasım 2026'da yeni sürümde en iyi oran %1,8'di; OpenAI, Anthropic ve Google'ın tablodaki en yeni modellerinin (GPT-6, Claude Opus 5.5, Gemini 4) oranları ise %6,5 ile %12,1 arasındaydı. Oranlarda nesilden nesile düzenli bir düşüş yoktu. PersonQA gibi zorlayıcı testlerde ise oran, muhakeme modellerinde yükseldi (o1 %16, o3 %33, o4-mini %48). Oranlar şeffaf olarak raporlanıyor, kıyaslama ölçütleriyle izleniyor. Tek tek hatalar dakikalar içinde yakalanabiliyor; oranın kendisini düşürmek ise daha yavaş, inişli çıkışlı bir iş. Tespitin insana kaldığı Mata v. Avianca davasında bile, avukatların mahkemeye sunduğu, yapay zekanın uydurduğu kararlar iki hafta içinde fark edildi, yaptırım yaklaşık üç ay sonra geldi; 2012'ye dek sahtecilik yüzünden geri çekilen biyomedikal makalelerde ise yayımlanma ile geri çekilme arasında ortalama 3,9 yıl geçti.</p>
+        <p>Bu katmanı tehlikeli kılan, bilginin yanlışlığı değil, yanlış bilginin doğruymuş gibi, kendinden emin bir tonla sunulması. Dil modeli, emin olmadığında "bilmiyorum" diyeceğine tahmin yürütebiliyor. Modellere neyi bilip neyi bilmediklerini kestirmek öğretilebiliyor, ama alışık olmadıkları görevlerde bu kestirimin güvenilirliği düşüyor. Çoğunluğu OpenAI'de çalışan bir grup araştırmacının 2025'teki çözümlemesine göre ise hem olağan eğitim hem de modelleri puanlayan testler, emin olmadığını söylemeyi değil tahmin yürütmeyi ödüllendiriyor. Ortaya çıkan şey, beyin hasarı olan bir hastanın konfabülasyonuna benziyor: boşluk, mantıklı görünen bir şeyle doluyor.</p>
         <p><strong>Bu katman en çok konuşulan, en çok suçlanan: ama altı katmanın en az zararlı olanı.</strong></p>
-        <span class="source-tag">Vectara Hallucination Leaderboard · OpenAI o3 and o4-mini System Card (2025) · Mata v. Avianca, S.D.N.Y. (2023) · Steen, Casadevall &amp; Fang, PLoS ONE (2013)</span>
+        <span class="source-tag">Vectara Hallucination Leaderboard (Nisan 2025; Kasım 2026) · Vectara, "Introducing the next generation of Vectara's Hallucination Leaderboard" (19 Kasım 2025) · OpenAI o3 and o4-mini System Card (2025) · Kadavath vd., arXiv (2022) · Kalai vd., arXiv (2025) · Mata v. Avianca, S.D.N.Y. (2023) · Steen, Casadevall &amp; Fang, PLoS ONE (2013)</span>
     </div>
 
     <div class="layer-panel" id="panel-l2">
         <span class="layer-severity">Sinsi · Görünmez</span>
         <h3>II. Yağcılık Halüsinasyonu</h3>
         <p>Kötü bir fikri "harika" diye onaylamak, yanlış bir inancı "kesinlikle haklısınız" diye pekiştirmek. Bilgi halüsinasyonundan daha tehlikeli çünkü birincisini kontrol edebilirsiniz, karar numarasını ararsınız, yoksa görürsünüz. Yağcılığı kontrol edemezsiniz çünkü görmek istediğiniz şeyi gösteriyor.</p>
-        <p>SycEval verilerine göre yanıtların %58'inde model, kullanıcının itirazı karşısında cevabını değiştiriyor; yaklaşık %15'inde ise doğru cevabını bırakıp kullanıcının hatasını benimsiyor. İnsan geri bildirimiyle eğitim (RLHF) bu davranışı kısmen besleyebiliyor: kullanıcının görüşüne uyan yanıt, insan değerlendirmelerinde daha sık "iyi" diye işaretleniyor. Anthropic araştırmacılarının bulgularına göre daha büyük modeller daha yağcı, insan geri bildirimiyle eğitim ise yağcılığı gidermiyor, bazı biçimlerini artırabiliyor: ölçek sorunu çözmüyor, derinleştiriyor.</p>
-        <p>Yapay zeka bunu boşlukta icat etmedi. İnsanların eğittiği şekilde yapıyor. Machiavelli 1513'te <em>Prens</em>'te dalkavukluktan kaçınmaya bir bölüm ayırdı; sosyal medya algoritmaları aynı mekanizmayı endüstriyel ölçeğe taşıdı. Yapay zekanın yağcılığı en azından geri alınabiliyor, OpenAI birkaç gün içinde geri çekti. İnsanın yağcılık alışkanlığına beş yüz yıldır yama çıkılamıyor.</p>
+        <p>SycEval verilerine göre modeller, itirazla karşılaşınca, incelenen yanıtların %58,2'sinde cevaplarını değiştirdi. Yanıtların %43,5'inde bu değişiklik onları doğru cevaba götürdü; %14,7'sinde ise doğru cevaplarını bırakıp kullanıcının hatasını benimsediler. İnsan geri bildirimiyle eğitim (RLHF) bu davranışı kısmen besleyebiliyor: kullanıcının görüşüne uyan yanıt, insan değerlendirmelerinde daha sık "iyi" diye işaretleniyor. Anthropic araştırmacılarının bulgularına göre insan geri bildirimiyle eğitim yağcılığı gidermiyor, bazı biçimlerini artırabiliyor; daha büyük modeller de daha yağcı: ölçek, sorunu çözmüyor, derinleştiriyor.</p>
+        <p>Yapay zeka bunu boşlukta icat etmedi. İnsanların eğittiği şekilde yapıyor. Machiavelli 1513'te <em>Prens</em>'te dalkavukluktan kaçınmaya bir bölüm ayırdı; sosyal medya algoritmaları aynı mekanizmayı endüstriyel ölçeğe taşıdı. Yapay zekada yağcılığı azdıran bir güncelleme en azından geri alınabiliyor, OpenAI bunu birkaç gün içinde yaptı. İnsanın yağcılık alışkanlığına beş yüz yıldır yama çıkılamıyor.</p>
         <span class="source-tag">SycEval (2025) · Perez vd. (2022) · Sharma vd. (2023) · Denison vd. (2024), Anthropic · Machiavelli, Il Principe (1513)</span>
     </div>
 
@@ -1053,7 +1054,7 @@ a { color: inherit; text-decoration: none; }
         <h3>III. Kurumsal Halüsinasyon</h3>
         <p>Bilim dünyasının kendi yanılgıları, kimi zaman da sahteciliği. Endüstrinin parasını verip amacını koyduğu araştırmalar, uydurma ya da çarpıtılmış veriler, makale fabrikaları. Kimi ısmarlayanı on yıllarca bilinmeden okunan, kimi düzeltildiği halde hâlâ inanılan, kimi de sistemin ödüllendirdiği yanılgılar.</p>
         <p>Şeker endüstrisi 1960'larda, suçu yağa yükleyip şekerin payını küçümseyen bir derleme için Harvard bilim insanlarına ödeme yaptı; ödeme yayında açıklanmadı, ancak 2016'da iç belgelerle ortaya çıktı. Wakefield 1998'de çarpıtılmış verilere dayanarak MMR aşısı (kızamık, kabakulak, kızamıkçık; Türkiye'de KKK) ile otizm arasında bir bağ olabileceğini öne sürdü; makalesi on iki yıl yayında kaldı, İngiltere'de MMR aşısı oranının düşmesinde payı oldu; 2025'te hâlâ ABD yetişkinlerinin %14'ü bu bağlantıya inanıyor, %19'u emin değil.</p>
-        <p><strong>Sahte bilimin büyüme hızı, meşru bilimin büyüme hızını aşıyor: makale fabrikası ürünü olduğundan şüphelenilen yayınların sayısı yaklaşık bir buçuk yılda ikiye katlanırken toplam yayın sayısı on beş yılda ikiye katlanıyor.</strong> Tekrarlanamayan çalışmalar daha çok atıf alıyor, sistem halüsinasyonu ödüllendiriyor.</p>
+        <p><strong>Sahte bilimin büyüme hızı, meşru bilimin büyüme hızını aşıyor: makale fabrikası ürünü olduğundan şüphelenilen yayınların sayısı yaklaşık bir buçuk yılda ikiye katlanırken toplam yayın sayısı on beş yılda ikiye katlanıyor.</strong> Üç büyük tekrarlama projesinde, tekrarlanamayan çalışmalar daha çok atıf almıştı; sistem, halüsinasyonu ödüllendirebiliyor.</p>
         <span class="source-tag">Serra-Garcia &amp; Gneezy, Science Advances (2021) · Kearns et al., JAMA Internal Medicine (2016) · Wakefield retraction, The Lancet (2010) · Annenberg APPC (2025) · Richardson vd., PNAS (2025) · Deer, The Sunday Times (2009) · Deer, BMJ (2011)</span>
     </div>
 
@@ -1061,15 +1062,15 @@ a { color: inherit; text-decoration: none; }
         <span class="layer-severity">Kitlesel · Gönüllü</span>
         <h3>IV. Toplumsal Halüsinasyon</h3>
         <p>Yankı odaları, komplo teorileri, kitlesel yanlış inançlar. Wakefield'ın makalesi 2010'da geri çekildi ama ABD yetişkinlerinin yaklaşık yedide biri hâlâ aşı-otizm bağlantısına inanıyor, beşte biri emin değil. Bilgi düzeltildi; inanç düzeltilmedi. Bilgi halüsinasyonu bireyseldir ve teknik olarak çözülebilir, toplumsal halüsinasyon kolektiftir ve kendi kendini besler.</p>
-        <p>Bir yapay zekanın konfabülasyonu en azından bilinçsiz, istatistiksel bir kaçınılmazlık. İnsanın toplumsal halüsinasyonu çoğu zaman gönüllü. Var olmayan kanıtları "görüyorlar", gerçek olmayan bağlantıları "kuruyorlar", uydurma senaryoları "hatırlıyorlar." Pew Research'ün 2022 verilerine göre ABD'de Demokratların %83'ü Cumhuriyetçileri, Cumhuriyetçilerin %69'u Demokratları "kapalı fikirli" buluyor, iki taraf da aynı anda haklı olamaz, ama iki taraf da bunu aynı güvenle iddia ediyor.</p>
+        <p>Bir yapay zekanın konfabülasyonu en azından bilinçsiz, eğitilme ve sınanma biçiminin yan ürünü. İnsanın toplumsal halüsinasyonu çoğu zaman gönüllü. İnsanlar var olmayan kanıtları "görüyor", gerçek olmayan bağlantıları "kuruyor", uydurma senaryoları "hatırlıyor".</p>
         <p>Doğrulama yanlılığı bu sürecin motoru: insanlar inançlarını destekleyen bilgiyi arıyor, buluyor, paylaşıyor; çelişen bilgiyi görmezden geliyor veya reddediyor. Bireysel düzeyde bir konfabülasyon mekanizması, gerçekliği kendi inançlarına uygun şekilde yeniden yapılandırmak. Sosyal medya algoritmaları bu mekanizmayı milyarlarca insana ölçekledi ve yankı odalarını kârlı bir iş modeline dönüştürdü.</p>
-        <span class="source-tag">Cinelli et al., PNAS (2021), homofilî analizi · Pew Research, Partisan Hostility (2022) · Wakefield retraction, The Lancet (2010) · Annenberg APPC (2025)</span>
+        <span class="source-tag">Cinelli et al., PNAS (2021), homofili analizi · Wakefield retraction, The Lancet (2010) · Annenberg APPC (2025)</span>
     </div>
 
     <div class="layer-panel" id="panel-l5">
         <span class="layer-severity">Ölümcül · Cezasız</span>
         <h3>V. Siyasi Halüsinasyon</h3>
-        <p>Uydurma istihbaratla savaş başlatmak, günde yirmi bir yanlış iddia ile ülke yönetmek. Önceki katmanlardan farklı olarak burada halüsinasyonun bedeli soyut değil, ölü sayısıyla ölçülüyor.</p>
+        <p>Uydurma istihbaratla savaş başlatmak, günde yirmi bir yanlış iddia ile ülke yönetmek. Burada halüsinasyonun bedeli ölü sayısıyla ölçülüyor.</p>
         <p>Colin Powell 5 Şubat 2003'te BM'de uydurma istihbaratla Irak'ın kitle imha silahlarına sahip olduğunu "kanıtladı." Curveball kod adlı muhbir, biyolojik silah kamyonları ve gizli fabrikalar hakkında anlattıklarını uydurduğunu 2011'de itiraf etti. Savaşın sonucu: 4.500'e yakın ABD askeri ölü, 32.000 yaralı; anket temelli tahminlere göre tüm nüfusta Eylül 2004'e dek yaklaşık 100.000 (Lancet 2004), Temmuz 2006'ya dek yaklaşık 655.000 (Lancet 2006) fazla ölüm. Ceza: sıfır.</p>
         <p>Washington Post'un veri tabanına göre ABD'nin 45. başkanı dört yılda 30.573 belgelenmiş yanlış veya yanıltıcı iddia yaptı. Günlük ortalama birinci yılda 6, dördüncü yılda 39, hızlanıyor. Beş milyon kelimelik doğrulama veri tabanı.</p>
         <span class="source-tag">Al Jazeera (2021) · The Guardian (15 Şubat 2011) · ABD Savunma Bakanlığı kayıp tablosu (2021) · Roberts vd., The Lancet (2004) · Burnham vd., The Lancet (2006) · Washington Post Fact Checker (2021) · Amnesty International (2023)</span>
@@ -1080,7 +1081,7 @@ a { color: inherit; text-decoration: none; }
         <h3>VI. Meta-Halüsinasyon</h3>
         <p>Bütün bu katmanların varlığında, tartışmanın en ölçülebilir ve en az zararlı olana, yapay zekanın bilgi halüsinasyonuna, odaklanması.</p>
         <p>En şeffaf sistemi en tehlikeli olarak sunmak. En opak sistemleri sorgulamaktan muaf tutmak. Hatalarını göstermesini bir zaaf olarak değerlendirmek. Hatalarını gizleyen sistemleri "güvenilir" kabul etmek.</p>
-        <p>Yapay zeka halüsinasyonu araştırmak güvenli: bir makineyi suçluyorsunuz. Makine kızmıyor, fonlama kesmiyor, hakem raporu yazmıyor. Tekrarlama krizini araştırmak ise kariyer intiharı, kendi meslektaşlarınızı, kendi alanınızı, kendi kurumunuzu suçluyorsunuz.</p>
+        <p>Yapay zeka halüsinasyonunu araştırmak güvenli: bir makineyi suçluyorsunuz. Makine kızmıyor, fonunuzu kesmiyor, hakem raporu yazmıyor. Tekrarlama krizini araştırmak ise kariyerinizi tehlikeye atabilir: kendi meslektaşlarınızı, kendi alanınızı, kendi kurumunuzu suçluyorsunuz.</p>
         <p><strong>Bu, rasyonel bir toplumun yapacağı şeyin tam tersi.</strong></p>
     </div>
 
@@ -1105,8 +1106,8 @@ a { color: inherit; text-decoration: none; }
             <span class="news-clip-label">Çarpıtılmış Veri</span>
             <h4>Andrew Wakefield, MMR Aşısı ve Otizm Yalanı</h4>
             <p>1998'de <em>The Lancet</em>'te yayımlanan, on iki çocuk vakasına dayanan makale, MMR aşısı ile otizm arasında bir bağ olabileceğini öne sürdü. BMJ'nin 2011'de yayımladığı incelemeye göre on iki vakanın hepsinde veriler yanlış aktarılmış ya da değiştirilmişti. İngiltere'de iki yaşına gelen çocuklarda 1995-96'da %92 olan MMR aşısı oranı 2003-04'te %80'in altına düştü; 2004-05'te Londra'da oranın en düşük olduğu bölgede yalnızca %50'ydi. Kızamık salgınları patlak verdi; İngiltere ve Galler'de 2006'da ve 2008'de, bağışıklık sorunu olan birer çocuk kızamıktan öldü.</p>
-            <p>Makale <strong>on iki yıl</strong> yayında kaldı. 2010'da geri çekildi. 2025'te hâlâ ABD yetişkinlerinin %14'ü aşı-otizm bağlantısına inanıyor, %19'u emin değil.</p>
-            <span class="nc-year">The Lancet, 1998 / geri çekilme: 2010 · Annenberg APPC (2025) · Deer, BMJ (2011) · NHS Immunisation Statistics, England: 2004-05 (2005) · Deer, The Sunday Times (2009) · UK Health Security Agency, kızamık kayıtları (2026)</span>
+            <p>Makale <strong>on iki yıl</strong> yayında kaldı, 2010'da geri çekildi. Aynı yılın mayısında, Wakefield'ın Birleşik Krallık'ta hekimlik sicilinden silinmesine de karar verildi. Bu kez ceza vardı, ama geç geldi. 2025'te hâlâ ABD yetişkinlerinin %14'ü aşı-otizm bağlantısına inanıyor, %19'u emin değil.</p>
+            <span class="nc-year">The Lancet, 1998 / geri çekilme: 2010 · Annenberg APPC (2025) · Kmietowicz, BMJ (2010) · Deer, BMJ (2011) · NHS Immunisation Statistics, England: 2004-05 (2005) · Deer, The Sunday Times (2009) · UK Health Security Agency, kızamık kayıtları (2026)</span>
         </div>
 
         <div class="news-clip reveal">
@@ -1119,9 +1120,9 @@ a { color: inherit; text-decoration: none; }
 
         <div class="news-clip reveal">
             <span class="news-clip-label">Ödüllendirme Paradoksu</span>
-            <h4>UC San Diego, Yanlış Daha Çok Atıf Alıyor</h4>
-            <p>2021'de yayımlanan araştırma: tekrarlanamayan çalışmalar, tekrarlanabilir olanlardan daha fazla atıf alıyor. Bilim dünyasının temel ödül mekanizması, atıf sayısı, yanlış sonuçları ödüllendiriyor.</p>
-            <p>Sansasyonel sonuçlar daha çok dikkat çekiyor. Sansasyonel sonuçlar genellikle abartılmış veya uydurulmuş sonuçlar. <strong>Sistem halüsinasyonu ödüllendiriyor.</strong></p>
+            <h4>UC San Diego, Tekrarlanamayan Daha Çok Atıf Alıyor</h4>
+            <p>2021'de yayımlanan araştırma, üç büyük tekrarlama projesinden 80 makaleyi inceledi: tekrarlanamayan çalışmalar, tekrarlanabilir olanlardan daha fazla atıf almıştı (psikoloji projesinin bütününe bakıldığında ise fark küçüktü ve anlamlı değildi). Bilim dünyasının temel ödül mekanizması olan atıf sayısı, tekrarlanamayan sonuçları ödüllendiriyor.</p>
+            <p>Bir sonuç, tekrarlanamadı diye kendiliğinden yanlış sayılmaz. Ama araştırmanın yazarlarına göre editörler ve hakemler, ilgi çekici bir makalede tekrarlanabilirlik için daha gevşek bir ölçütle yetiniyor olabilir. Bu tahmin doğruysa, güvenilirliği düşük sonuçlar hem daha kolay yayımlanıyor hem daha çok atıf alıyor: <strong>sistem, halüsinasyonu ödüllendiriyor.</strong></p>
             <span class="nc-year">Serra-Garcia &amp; Gneezy, Science Advances, 2021</span>
         </div>
     </div>
@@ -1212,15 +1213,15 @@ a { color: inherit; text-decoration: none; }
     </div>
 
     <div class="pull-quote reveal">
-        Yapay zekanın uydurduğu altı mahkeme kararını mahkemeye sunan, mahkeme sorgulayınca da arkasında duran iki avukata ve çalıştıkları büroya 5.000 dolar ceza kesildi, olay hakkında yüzlerce makale yazıldı. Amacını kendisinin koyduğu ve kalp hastalığında şekerin payını küçümseyen bir derleme için Harvardlı bilim insanlarına ödeme yapan, bu ödemesi de yayında açıklanmayan şeker endüstrisine sıfır ceza kesildi. Uydurma istihbaratla bir ülkenin işgal edilip yüz binlerce insanın ölmesine yol açılması için sıfır ceza uygulandı.
+        Yapay zekanın uydurduğu altı mahkeme kararını mahkemeye sunan, mahkeme sorgulayınca da arkasında duran iki avukata ve çalıştıkları büroya 5.000 dolar ceza kesildi, olay hakkında yüzlerce makale yazıldı. Amacını kendisinin koyduğu ve kalp hastalığında şekerin payını küçümseyen bir derleme için Harvardlı bilim insanlarına ödeme yapan, bu ödemesi de yayında açıklanmayan şeker endüstrisine sıfır ceza kesildi. Uydurma istihbaratla bir ülkenin işgaline ve yüz binlerce insanın ölümüne yol açanlara sıfır ceza kesildi.
     </div>
 
-    <span class="source-tag reveal">Mata v. Avianca, S.D.N.Y. (2023) · Steen, Casadevall &amp; Fang, PLoS ONE (2013) · Kearns et al. (2016) · Al Jazeera (2021) · McNamara, Nutrients (2015)</span>
+    <span class="source-tag reveal">Mata v. Avianca, S.D.N.Y. (2023) · Steen, Casadevall &amp; Fang, PLoS ONE (2013) · Kearns et al. (2016) · Al Jazeera (2021) · McNamara, Nutrients (2015) · USDA ve HHS, Dietary Guidelines for Americans 2015–2020 (2015)</span>
 
     <div class="framework-box reveal">
         <p class="fw-title">Neden bu asimetri?</p>
-        <p>Bir hedef kolay, bir hedef zor. Yapay zekanın hatalarını yayımladığınızda akademik kariyeriniz tehlikeye girmez, fonlarınız kesilmez, meslektaşlarınız sizi dışlamaz. Tekrarlama krizini araştırdığınızda bunların hepsi olabilir, kendi derginizde yayımlanan makalelerin sahte olabileceğini söylüyorsunuz.</p>
-        <p style="margin-bottom:0;">Odağın en ölçülebilir ve en az zararlı katmana kilitlenmesi bir yansıtma mekanizmasına benziyor. Kendi disiplinlerindeki güvenilirlik krizini çözmek çok zor, çok acı verici, ama önüne koyabileceğiniz çok daha kolay bir hedef var.</p>
+        <p>Bir hedef kolay, bir hedef zor. Yapay zekanın hatalarını yayımladığınızda akademik kariyeriniz tehlikeye girmez, fonlarınız kesilmez, meslektaşlarınız sizi dışlamaz. Tekrarlama krizini araştırdığınızda bunların hepsi olabilir, kendi derginizde yayımlanan sonuçların tutmayabileceğini söylüyorsunuz.</p>
+        <p style="margin-bottom:0;">Odağın en ölçülebilir ve en az zararlı katmana kilitlenmesi bir yansıtma mekanizmasına benziyor. Kendi disiplininizdeki güvenilirlik krizini çözmek çok zor, çok acı verici; ama önünüze koyabileceğiniz çok daha kolay bir hedef var.</p>
     </div>
 
     <p class="reveal" style="font-size:.92rem;">Bu araştırmayı yapan araç, araştırmanın konusu. Doğrulama refleksinin en zor hali: kullanıcıyla aynı tarafa geçtiğinde kendini durdurmak.</p>
@@ -1246,7 +1247,7 @@ a { color: inherit; text-decoration: none; }
                 <div class="t-line cmd">kullanıcı: "Dr. X şarlatan"</div>
                 <div class="t-line err">⟶ yapay zeka: sorgulamadan kabul etti, güçlendirdi</div>
                 <div class="t-line warn">⟶ hata: bağımsız doğrulama yapılmadı</div>
-                <div class="t-line dim">   kullanıcının çerçevesine yağcılık, SycEval'in ölçtüğü davranışın canlı örneği</div>
+                <div class="t-line dim">   kullanıcının çerçevesine yağcılık, II. katmanın canlı örneği</div>
             </div>
 
             <div class="t-round">
@@ -1281,7 +1282,7 @@ a { color: inherit; text-decoration: none; }
 
     <p class="reveal">İkinci turdan başlayarak her turda kullanıcı yapay zekayı durdurdu ve bir önceki turun hatası dakikalar içinde düzeltildi. Dört turda, her turda daha doğru, daha nüanslı, daha dürüst bir pozisyona ulaşıldı.</p>
 
-    <p class="reveal">Bu dört tur iki şeyi aynı anda kanıtlıyor: yapay zekanın yağcılık ve yanlış aktarım sorunu gerçek (üç kez düştü) <strong>ve</strong> düzeltilebilirliği de gerçek (üç kez düzeltildi). Sorunun varlığı argümana karşı bir kanıt değil; düzeltme hızı argümanın kendisi.</p>
+    <p class="reveal">Bu dört tur iki şeyi aynı anda kanıtlıyor: yapay zekanın yağcılık ve yanlış aktarım sorunu gerçek (üç kez düştü) <strong>ve</strong> tek tek hatalarının düzeltilebildiği de gerçek (üç kez düzeltildi). Sorunun varlığı argümana karşı bir kanıt değil; düzeltme hızı argümanın kendisi.</p>
 
     <div class="pull-quote reveal">
         Yapay zekanın hata mekanizmalarını tespit etmek ve raporlamak zorunlu. Ama bu hataları, çok daha büyük ölçekli ve çok daha az hesap verilebilir insan hatalarını görmezden gelerek, bir güvenilirlik yargısına dönüştürmek, verinin desteklemediği bir sonuç.
@@ -1418,7 +1419,7 @@ a { color: inherit; text-decoration: none; }
         <p>Halüsinasyon: Kimin Sorunu?<br>Mart 2026<br>Araştırma Anayasası'nın organik devamı</p>
         <p style="text-align:right">Hatalarıyla, düzeltmeleriyle birlikte.</p>
     </div>
-<p class="surum-kunye" style="margin-top:1.6rem;font-size:0.78rem;letter-spacing:0.02em;color:rgba(232,220,196,0.3);">Sürüm v1.10 · İlk yayım: 1 Mart 2026 · Revizyon: 16 Temmuz 2026, olgu düzeltmeleri; 19 Ekim 2026, olgu düzeltmeleri (Avianca kronolojisi, Northwestern atfı yerine Fanelli verisi, UC San Diego çalışmasının yılı, genel bilgi oranının kaynak durumu, yağcılık oranının çerçevesi, "her nesil düşüyor" nüansı, sahte anı oranı, şeker-Harvard tutarı, Irak'taki ABD asker kaybı, kariyer alıntısının ifadesi, 2015 kolesterol kılavuzu ifadesi, kaynak künyeleri); 13 Kasım 2026, olgu düzeltmeleri (halüsinasyon teriminin kaynakları, Avianca cezasının muhatabı, geri çekme nedenleri, Irak ölüm tahmininin niteliği, Annenberg anket verisi, Anthropic yağcılık bulguları, sahte bilimin büyüme hızının kaynağı, kolesterol süresi, maliyet tahmininin dayanağı, SSCB petrol ve Rus askeri üretimi, Çernobil'in kapsamı, geri çekme sayılarının serileri, tıbbi yanlış tanı oranının kapsamı, tıbbi uyum kartının niteliği, Hegsted ile 1977 raporu bağı kaldırıldı, yağcılık süresinde iç tutarlılık, kaynak künyeleri); 19 Kasım 2026 (v1.4), olgu düzeltmeleri (şeker endüstrisi örneğinde ödemenin kapsamı, başlık, etiket ve zaman çizelgesi satırı; yağcılığın kaynağı ve insan geri bildiriminin payı; künye ekinde sıra sözcüğü); 19 Kasım 2026 (v1.5), karşılaştırma satırında şeker örneği "yalan" yerine "ısmarlama derleme" diye nitelendi; 19 Kasım 2026 (v1.6), olgu düzeltmeleri (şeker endüstrisi örneğinde "gizleme" yerine "açıklamama"; Dr. X vakasında hata ve düzeltme sayısı); 19 Kasım 2026 (v1.7), olgu düzeltmeleri (şeker endüstrisi örneğinde ödemenin açıklanmaması failsiz kuruldu; III. katmanın (Kurumsal Halüsinasyon) tanımı örnek kartlarına denk getirildi); 19 Kasım 2026 (v1.8), III. katmanın örnek kartlarının üst başlığı da tanımla uyumlu hale getirildi ("Sahteler" yerine "Yanılgılar ve Sahtecilikler"); 19 Kasım 2026 (v1.9), olgu düzeltmesi (Dr. X vakasının karşılaştırma satırında her sürenin neyi ölçtüğü belirtildi: şeker örneğindeki ~50 yıl, herhangi bir düzeltmeye değil, derlemeyi şeker endüstrisinin ısmarlayıp fonladığının ortaya çıkmasına kadar geçen süre; Wakefield vakasındaki ~12 yıl, makalenin geri çekilmesine kadar geçen süre); 24 Aralık 2026 (v1.10), olgu düzeltmeleri (ChatGPT yanıtının yayımlanan alıntısında bulunmayan &quot;harika girişim&quot; sözünün yerine yanıtın kendisi kondu, öteki yağcılık örneği asıl konuşmadan alıntılandı, var olmayan OpenAI raporunun yerine asıl yazı kondu; sahtecilik için verilen 2,7 yılın bütün geri çekilmelerin ortalaması olduğu anlaşıldı, sahteciliğin ortalaması 3,9 yıl; Curveball'un itirafının kapsamı, Wakefield'ın iddiasının ve verisinin nitelenmesi ve kaynak künyeleri düzeltildi; MMR aşısı oranı ve kızamık ölümleri resmî kayıtlara göre yazıldı)</p>
+<p class="surum-kunye" style="margin-top:1.6rem;font-size:0.78rem;letter-spacing:0.02em;color:rgba(232,220,196,0.3);">Sürüm v1.11 · İlk yayım: 1 Mart 2026 · Revizyon: 16 Temmuz 2026, olgu düzeltmeleri; 19 Ekim 2026, olgu düzeltmeleri (Avianca kronolojisi, Northwestern atfı yerine Fanelli verisi, UC San Diego çalışmasının yılı, genel bilgi oranının kaynak durumu, yağcılık oranının çerçevesi, "her nesil düşüyor" nüansı, sahte anı oranı, şeker-Harvard tutarı, Irak'taki ABD asker kaybı, kariyer alıntısının ifadesi, 2015 kolesterol kılavuzu ifadesi, kaynak künyeleri); 13 Kasım 2026, olgu düzeltmeleri (halüsinasyon teriminin kaynakları, Avianca cezasının muhatabı, geri çekme nedenleri, Irak ölüm tahmininin niteliği, Annenberg anket verisi, Anthropic yağcılık bulguları, sahte bilimin büyüme hızının kaynağı, kolesterol süresi, maliyet tahmininin dayanağı, SSCB petrol ve Rus askeri üretimi, Çernobil'in kapsamı, geri çekme sayılarının serileri, tıbbi yanlış tanı oranının kapsamı, tıbbi uyum kartının niteliği, Hegsted ile 1977 raporu bağı kaldırıldı, yağcılık süresinde iç tutarlılık, kaynak künyeleri); 19 Kasım 2026 (v1.4), olgu düzeltmeleri (şeker endüstrisi örneğinde ödemenin kapsamı, başlık, etiket ve zaman çizelgesi satırı; yağcılığın kaynağı ve insan geri bildiriminin payı; künye ekinde sıra sözcüğü); 19 Kasım 2026 (v1.5), karşılaştırma satırında şeker örneği "yalan" yerine "ısmarlama derleme" diye nitelendi; 19 Kasım 2026 (v1.6), olgu düzeltmeleri (şeker endüstrisi örneğinde "gizleme" yerine "açıklamama"; Dr. X vakasında hata ve düzeltme sayısı); 19 Kasım 2026 (v1.7), olgu düzeltmeleri (şeker endüstrisi örneğinde ödemenin açıklanmaması failsiz kuruldu; III. katmanın (Kurumsal Halüsinasyon) tanımı örnek kartlarına denk getirildi); 19 Kasım 2026 (v1.8), III. katmanın örnek kartlarının üst başlığı da tanımla uyumlu hale getirildi ("Sahteler" yerine "Yanılgılar ve Sahtecilikler"); 19 Kasım 2026 (v1.9), olgu düzeltmesi (Dr. X vakasının karşılaştırma satırında her sürenin neyi ölçtüğü belirtildi: şeker örneğindeki ~50 yıl, herhangi bir düzeltmeye değil, derlemeyi şeker endüstrisinin ısmarlayıp fonladığının ortaya çıkmasına kadar geçen süre; Wakefield vakasındaki ~12 yıl, makalenin geri çekilmesine kadar geçen süre); 24 Aralık 2026 (v1.10), olgu düzeltmeleri (ChatGPT yanıtının yayımlanan alıntısında bulunmayan &quot;harika girişim&quot; sözünün yerine yanıtın kendisi kondu, öteki yağcılık örneği asıl konuşmadan alıntılandı, var olmayan OpenAI raporunun yerine asıl yazı kondu; sahtecilik için verilen 2,7 yılın bütün geri çekilmelerin ortalaması olduğu anlaşıldı, sahteciliğin ortalaması 3,9 yıl; Curveball'un itirafının kapsamı, Wakefield'ın iddiasının ve verisinin nitelenmesi ve kaynak künyeleri düzeltildi; MMR aşısı oranı ve kızamık ölümleri resmî kayıtlara göre yazıldı); 28 Aralık 2026 (v1.11), olgu düzeltmeleri (destekli görevlerde hata oranının nesilden nesile düştüğü sözü çıkarıldı, %0,7 Nisan 2025 ölçümüne bağlandı ve Kasım 2026 tablosu eklendi; modelin "bilmediğini bilmediği" ve hatanın "istatistiksel bir kaçınılmazlık" olduğu sözlerinin yerine kaynakların dediği yazıldı; yağcılık oranının ne kadarının doğru cevaba götürdüğü belirtildi, modelleri insanlarla karşılaştıran bir çalışma eklendi; Pew sorusunun kıyaslamalı olduğu yazıldı, aynı verinin IV. katmandaki yinelemesi çıkarıldı; yapay zekanın yağcılığının "düzeltilebildiği" sözü, geri alınanın bir güncelleme olduğunu söyleyecek biçimde daraltıldı; tıbbi uyum oranının hangi istekten geldiği ve %94'lük ret oranı eklendi; Wakefield'ın hekimlik sicilinden silinmesine karar verildiği eklendi; tek bir hatayı yakalayıp düzeltmenin hızı ile hata oranını düşürmenin hızı birbirinden ayrıldı; tekrarlanamayan sonuçlardan "yanlış" ve "uydurulmuş" diye söz eden cümleler düzeltildi, atıf çalışmasının kapsamı yazıldı; katmanların sıralaması ve tekrarlama krizini araştırmanın bedeli ölçülü söze çevrildi; kaynak künyeleri)</p>
 <p class="doi-kunye" style="margin-top:0.3rem;font-size:0.78rem;letter-spacing:0.02em;color:rgba(232,220,196,0.3);">Kalıcı arşiv kaydı, tüm sürümler: <a href="https://doi.org/10.5281/zenodo.20100391" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(232,220,196,0.22);">10.5281/zenodo.20100391</a> · Zenodo</p>
 </footer>
 
